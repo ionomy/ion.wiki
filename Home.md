@@ -28,11 +28,15 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 [https://www.facebook.com/ionomy](https://www.facebook.com/ionomy) ionomy Facebook<br>
 [https://www.reddit.com/r/ionomy](https://www.reddit.com/r/ionomy) ionomy Reddit<br>
 [https://www.youtube.com/channel/UCGv83TrsLWS73jlhYFgIsnw](https://www.youtube.com/channel/UCGv83TrsLWS73jlhYFgIsnw) ionomy YouTube channel<br>
+[https://support.ionomy.com/hc](https://support.ionomy.com/hc) ionomy support Zendesk Help centre <br>
+
 <br>
 **Others**
 <br>
 
 [https://twitter.com/ionbits](https://twitter.com/ionbits) ionomy news feed<br>
+[https://twitter.com/ion_community](https://twitter.com/ion_community) [http://ion.community](http://ion.community) forum feed<br>
+[https://twitter.com/ionmadness](https://twitter.com/ionmadness) ionmadness commentary<br>
 [https://discord.gg/v2AQhpg](https://discord.gg/v2AQhpg) ION Discord chat channels<br>
 [https://t.me/ionomy](https://t.me/ionomy) Ion Telegram Group <br>
 [https://ion.community](https://ion.community) ion community forum<br>
@@ -42,7 +46,7 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 **General Links** 
 
 [http://ion.nodes4u.co/](http://ion.nodes4u.com/) ION Masternode Growth and Revenue (Credit to Mr Coins)<br>
-[http://masternodes.ionomy.com](http://masternodes.ionomy.com/) Visual live Masternodes GUI (Credit to woh_jason)<br>
+[https://masternodes.pro/stats/ion](https://masternodes.pro/stats/ion) Visual live Masternodes GUI (Credit to woh_jason)<br>
 [https://bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Trading 
 exchange - Bittrex<br>
 [http://ionomy.wiki](http://ionomy.wiki) The ionomy wiki 
