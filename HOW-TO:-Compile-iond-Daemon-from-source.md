@@ -72,7 +72,6 @@ rpcallowip=127.0.0.1<br>
 daemon=1<br>
 server=1<br>
 debug=1<br>
-testnet=1<br>
 staking=1<br>
 bind=ip:<YOUR IP>:12700<br>
 
@@ -99,7 +98,6 @@ rpcallowip=127.0.0.1<br>
 daemon=1<br>
 server=1<br>
 debug=1<br>
-testnet=1<br>
 staking=1<br>
 bind=ip:<YOUR IP>:12700<br>
 masternode=1<br>
