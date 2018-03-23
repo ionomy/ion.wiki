@@ -79,8 +79,8 @@ bind=ip:<YOUR IP>:12700<br>
 **Sample ioncoin.conf with Testnet enabled**
 
 testnet=1
-rpcuser=2lk;j;a/281uhdga;alhkj<br>
-rpcpassword=223kjlf;23;lkjznw;la2nuiogp2<br>
+rpcuser=user<br>
+rpcpassword=pass<br>
 listen=0<br>
 server=1<br>
 daemon=1<br>
