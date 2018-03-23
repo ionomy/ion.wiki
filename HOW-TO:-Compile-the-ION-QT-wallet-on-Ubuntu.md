@@ -90,7 +90,7 @@ server=1<br>
 debug=1<br>
 testnet=1<br>
 staking=1<br>
-bind=ip:<YOUR IP>:12700<br>
+bind=ip:<YOUR IP>:27170<br>
 
 **Sample ioncoin.conf with Testnet enabled**
 
@@ -104,7 +104,7 @@ logtimestamps=1<br>
 maxconnections=256<br>
 masternode=1<br>
 externalip=158.69.120.138<br>
-masternodeaddr=158.69.120.138:27170<br>
+masternodeaddr=158.69.120.138:12700<br>
 masternodeprivkey=93ULydF2EviXyytqhuebWVQdBJRq6y17q9wr4YerqPw4ne9MQpX<br>
 
 **Sample ioncoin.conf w/enabled masternode:**
@@ -117,9 +117,9 @@ server=1<br>
 debug=1<br>
 testnet=1<br>
 staking=1<br>
-bind=ip:<YOUR IP>:12700<br>
+bind=ip:<YOUR IP>:27170<br>
 masternode=1<br>
-masternodeaddr=<your ip>:12700<br>
+masternodeaddr=<your ip>:27170<br>
 masternodeprivkey=<MasternodePrivateKey>
 
 **Sample Masternode.conf**
