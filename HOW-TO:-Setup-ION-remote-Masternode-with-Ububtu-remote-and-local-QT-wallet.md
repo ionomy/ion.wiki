@@ -122,7 +122,7 @@ cd ion-3.0.0/bin
 
 Edit ioncoin.conf in the data dir:
      
-`nano ~/.ion/ioncoin.conf`
+`nano ~/.ioncoin/ioncoin.conf`
 
 **Add the following lines:**
 
