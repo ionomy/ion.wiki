@@ -1,6 +1,6 @@
 **ION Masternode Setup**
 
-An ION Masternode requires a working knowledge of Linux, as well as that of the Blockchain and it's technology. A Masternode must be set up properly as requires good security and maintenance with regular wallet updates should they occur.
+An ION Masternode requires a working knowledge of Linux, as well as that of the Blockchain and its technology. A Masternode must be set up properly as requires good security and maintenance with regular wallet updates should they occur.
 
 **Preparation**
 
@@ -13,7 +13,7 @@ The local Ubuntu server IP address.
 Port 12700 open to your Ubuntu server
 For the successful continuation of this guide, you must run a ION QT wallet on your computer.
 
-For clarity we will refer to your existing ION QT wallet as the **Local** wallet, and the Ubuntu Masternode running VPS machine as your **Remote** wallet
+For clarity, we will refer to your existing ION QT wallet as the **Local** wallet, and the Ubuntu Masternode running VPS machine as your **Remote** wallet
 
 We will be following the steps below in order.
 
@@ -58,7 +58,7 @@ Enter the following command
 getaccountaddress YourMasternodeName (e.g. masternode01)
 Keep the returned key safe as you will need this later.
 
-**Send 20,000 ION to the Masternode collatoral address**
+**Send 20,000 ION to the Masternode collateral address**
 
 Staying in the local wallet, send exactly 20,000 ION to the Masternode address you just generated. 
 
@@ -108,9 +108,9 @@ tar -zxvf ionname
 
 **Go to your ION bin directory**
 
-cd ion-3.0.0/bin
+cd ion-3.1.0.1/bin
 
-*Note: If this is the first time running the wallet in the VPS, you’ll need to  to start the wallet 
+*Note: If this is the first time running the wallet in the VPS, you’ll need to start the wallet: 
 
 `./iond &`
 
@@ -222,4 +222,4 @@ You can find your wallet in the following directory:
 - Mac: ~/Library/Application\ Support/ion/
 - Windows: %APPDATA%\ion\
 
-* Remember to back up you Masternode collatoral address private keys to a safe and secure location, without these and in the event of a system failure you could potentially lose your coins.
+* Remember to back up you Masternode collateral address private keys to a safe and secure location, without these and in the event of a system failure you could potentially lose your coins.
