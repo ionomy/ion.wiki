@@ -1,1 +1,1 @@
-Update your ION Qt and Daemon instances now to 3.1.0.1 BEFORE the fork from ionomy GitHub Releases
+Update your ION Qt and Daemon instances now to 3.1.0.1 BEFORE the fork, available from ionomy GitHub Releases
