@@ -40,7 +40,7 @@ Once you have selected and opened the Terminal window, you are then ready to ent
 
 * _Make sure to check for the latest version_
 
-git clone -repo-
+`git clone https://github.com/ion`
 
 **Change to the ION directory** 
 
