@@ -104,7 +104,7 @@ Go to your home directory
 
 **Unzip and extract** 
 
-tar -zxvf ionname
+tar -zxvf ion-3.1.01-x86_64-linux-gnu.tar.xz
 
 **Go to your ION bin directory**
 
