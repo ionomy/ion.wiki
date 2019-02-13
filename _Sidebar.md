@@ -32,6 +32,8 @@
 
 **ionomy extra info**
 
+[ionomy Support Help Centre](https://support.ionomy.com/hc/)
+
 [ION coin Technical Whitepaper](https://github.com/ionomy/ion/wiki/ION-Technical-Whitepaper)
 
 [ion coin Bounty Procedures](https://github.com/ionomy/ion/wiki/ion-Bounty-Information)
