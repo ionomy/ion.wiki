@@ -10,17 +10,15 @@
 
 [HOW TO: Upgrade your to ION 3.0 (windows)](https://github.com/ionomy/ion/wiki/HOW-TO:-Upgrade-your-to-ION-3.0-(windows))
 
-**ION Qt & Daemon functions**
-
 **ION Masternodes**
 
 [ION Masternode FAQ](https://github.com/ionomy/ion/wiki/Masternode-FAQ)
 
 [HOW TO: Setup ION remote Masternode with Ububtu remote and local QT wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-remote-Masternode-with-Ububtu-remote-and-local-QT-wallet)
 
-**General**
-
 **Wallet backup**
+
+[How to: backup ION coin blockchain database](https://support.ionomy.com/hc/en-us/articles/360017731391-How-to-backup-ION-coin-blockchain-database)
 
 [HOW TO: Export Private Keys from **OLD** ion QT](https://github.com/ionomy/ion/wiki/HOW-TO:-Export-Private-Keys-from-**OLD**-ion-QT)
 
@@ -30,9 +28,7 @@
 
 [HOW TO: Convert Zerocoin xION to ION](https://github.com/ionomy/ion/wiki/HOW-TO:-Convert-xION-to-ION)
 
-**ION coin Masternodes**
-
-[HOW TO: Compile iond Daemon from source](https://github.com/ionomy/ion/wiki/HOW-TO:-Compile-iond-Daemon-from-source)
+[How to: Backup and restore xION Zerocoin private seed](https://support.ionomy.com/hc/en-us/articles/360018387931-How-to-Backup-and-restore-xION-Zerocoin-private-seed)
 
 **ionomy extra info**
 
@@ -41,3 +37,4 @@
 [ion coin Bounty Procedures](https://github.com/ionomy/ion/wiki/ion-Bounty-Information)
 
 [ionomy Bounty Information](https://github.com/ionomy/ion/wiki/ionomy-Bounty-Information)
+
