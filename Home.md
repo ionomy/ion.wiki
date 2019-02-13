@@ -1,4 +1,4 @@
-### Welcome to the ION wiki! - for all you digital currency gaming needs.<br>
+### Welcome to the ION GitHub wiki! - for all you digital currency, ION masternodes and gaming needs.<br>
 <br>
 <br>
 <br>
@@ -6,7 +6,7 @@
 
 The goal of ionomy.com is to make it easy for any user to discover digital currency. New users learn how our digital currency, called ION, works by using it on an intuitively designed platform. Mobile and desktop platforms make ION accessible to nearly all users.<br>
 <br>
-The ionomy.com website is a full featured financial platform that’s easy to use. Web-based wallets for both ION and Bitcoin (BTC) make it a snap for users to store, send, and receive coin. Users can deposit ION into staking wallets to get even more ION at fixed rates of return, paid daily.
+The ionomy.com website is a full featured financial platform that’s easy to use. Web-based wallets for both ION and Bitcoin (BTC) make it a snap for users to store, send, and receive coin. 
 <br>
 <br>
 As with any Cryptocurrency, individuals can also store and stake their ION on local private wallets outside the platform on any major operating system. Intermediate and advanced users with 20,000 ION can host “Masternodes”. These Masternodes help secure the network and are rewarded with ION for that work. See the ION Technical White Paper for details.
@@ -29,7 +29,7 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 [support@ionomy.com] Technical support is available 24 hours a day, 365 days a year.<br>
 <br>
 
-**Others**
+**ionomy Community**
 
 
 [https://twitter.com/ion_community](https://twitter.com/ion_community) ION coin  community Twitter feed<br>
@@ -57,4 +57,6 @@ exchange<br>
 <br>
 <br>
 -
-This is the ionomy code, compiling and resource wiki, for the ionomy articles wiki visit: [http://ionomy.wiki](http://ionomy.wiki)
+This is the ionomy code, compiling and resource wiki, for the ionomy articles wiki visit:
+
+[ionomy wiki](https://ionomy.wiki)
