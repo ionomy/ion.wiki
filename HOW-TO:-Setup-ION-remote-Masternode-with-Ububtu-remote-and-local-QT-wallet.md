@@ -100,7 +100,7 @@ Go to your home directory
 **Download the latest version from the ION GitHub repository** 
 (always check for the latest version)
 
-`wget https://github.com/ion`
+`wget https://github.com/ioncoincore`
 
 **Unzip and extract** 
 
