@@ -3,6 +3,7 @@
 <br>
 The goal of ionomy.com is to make it easy for any user to discover digital currency. New users learn how our digital currency, called ION, works by using it on an intuitively designed platform. Mobile and desktop platforms make ION accessible to all users.<br>
 <br>
+
 [ionomy portal](https://www.ionomy.com)<br>
 
 A fully featured financial platform that’s easy to use. Web-based wallets for both ION and BTC, Dash, PIVX, SLX and WGR  make it a snap for users to store, send, and receive coin. The Alchemy cryptocurrency exchange makes it easy to trade and stock up on the order books there. 
@@ -46,8 +47,8 @@ Keep up to date on our ionomy chat channels
 
 ### ION network statistics
 
-[http://ion.nodes4u.co/](http://ion.nodes4u.com/) ION Masternode Growth and Revenue (Credit to Mr 
-[https://masternodes.pro/stats/ion](https://masternodes.pro/stats/ion) Visual live Masternodes GUI (Credit to mnp_jason)<br>
+[http://ion.nodes4u.co/](http://ion.nodes4u.com/) ION Masternode Growth and Revenue<br>
+[https://masternodes.pro/stats/ion](https://masternodes.pro/stats/ion) Visual live Masternodes GUI <br>
 
 ### BTC/ION Trading exchanges and markets
 
