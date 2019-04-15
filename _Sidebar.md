@@ -40,8 +40,8 @@
 [Running-ION](Running-ION)<br><br>
 
 **Gitian**<br><br>
-[Gitian Building](https://github.com/cevap/ion/wiki/gitian-building)<br><br>
-  [Gitian Building on Google Console](https://github.com/cevap/ion/wiki/gitian-building-setup-gitian-debian-Google-Console)<br><br>
+[Gitian Building](Gitian-building)<br><br>
+[Gitian Building on Google Console](Gitian Building on Google Console)<br><br>
 
 **Developer-Documentation**<br><br>
 [API-Calls-List](API-Calls-List)<br><br>
