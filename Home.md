@@ -20,20 +20,17 @@ The ionomy makes it easy for third party and indie game devs to integrate right 
 
 ### Crypto Gravity v2.0<br><br>
 
-![Crypto Gravity](https://ionomy.wiki/images/CryptoGravityv2_Gameplay.gif)<br>
+![CryptoGravityv2](https://ionomy.wiki/images/CryptoGravityv2_Gameplay.gif)<br>
 
 This was the very first game from ionomy Studios! It has been totally rebuilt and just re-released, the weekly tournaments are in full flow, get involved now to try to get on the leaderboards and win real cash prizes!
 
 iOS:  [[https://itunes.apple.com/us/app/crypto-gravity/id1159880440]]<br>
 Android: [[https://play.google.com/store/apps/details?id=com.ionomy.cryptogravity&hl=en_US]]
 
-### Offroad Heat <br><br>
+
+### OffroadHeat <br><br>
 
 ![Offroad Heat](https://ionomy.wiki/images/OffroadHeat_Gameplay.gif)<br>
-
-
-
-
 
 Offroad Heat homepage - [[https://offroadheat.com]] <br>
 Offroad Heat  - Android: [[https://play.google.com/store/apps/details?id=com.ionomy.heat]]<br>
