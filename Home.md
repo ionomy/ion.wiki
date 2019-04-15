@@ -1,23 +1,27 @@
-### Welcome to the ION GitHub wiki! - for all you digital currency, ION masternodes and gaming needs.<br>
+### Welcome to the ION GitHub wiki! - for all your digital currency, ION coin masternodes and gaming developers needs.<br>
+
 <br>
+The goal of ionomy.com is to make it easy for any user to discover digital currency. New users learn how our digital currency, called ION, works by using it on an intuitively designed platform. Mobile and desktop platforms make ION accessible to all users.<br>
 <br>
+[ionomy portal](https://www.ionomy.com)<br>
+
+A fully featured financial platform that’s easy to use. Web-based wallets for both ION and BTC, Dash, PIVX, SLX and WGR  make it a snap for users to store, send, and receive coin. The Alchemy cryptocurrency exchange makes it easy to trade and stock up on the order books there. 
 <br>
 
-
-The goal of ionomy.com is to make it easy for any user to discover digital currency. New users learn how our digital currency, called ION, works by using it on an intuitively designed platform. Mobile and desktop platforms make ION accessible to nearly all users.<br>
 <br>
-The ionomy.com website is a full featured financial platform that’s easy to use. Web-based wallets for both ION and Bitcoin (BTC) make it a snap for users to store, send, and receive coin. 
-<br>
-<br>
-As with any Cryptocurrency, individuals can also store and stake their ION on local private wallets outside the platform on any major operating system. Intermediate and advanced users with 20,000 ION can host “Masternodes”. These Masternodes help secure the network and are rewarded with ION for that work. See the ION Technical White Paper for details.
-<br>
-<br>
-
-**Social media and info**
+As with any Cryptocurrency, individuals can also store and stake their ION on local private (downloadable desktop and command console) client wallets outside the platform on any major operating system. Intermediate and advanced users with 20,000 ION can host Masternodes” locally on their own machines. These Masternodes help secure the network and are rewarded with ION for that work. Hosted Masternodes for DASH, ION, PIVX, WGR and SLX are available on the ionomy portal, setup is easy and after depositing the collateral required and confirmed, with just a couple of clicks they are up and running in minutes with the payout rewards deposited straight into your ionomy wallet for use.*
 <br><br>
-**Official Channels**
-<br>
 
+*_The different coin masternodes blockchains and networks reward structures (and masternodes onlines) vary with their payouts, some are daily, some can take a week or more before rewards are gained._
+
+### Gaming
+
+The ionomy makes it easy for third party and indie game devs to integrate right into the ionomy economy with the Game Grid suite of developer dashboard and API Tools.  https://gamegrid.network <br> <br>If your an avid gamer, weekly gaming tournaments to win ION cryptocurrency are taking part right now with the three games available from ionomy Studios, get involved now and see if you can make it onto the leaderboards and win real cash paid directly into your ionomy portal wallet; details are below.
+<br>
+### Social media and info
+News and updates from around the ionomy
+<br>
+<br>
 [https://ionomy.com](https://ionomy.com) ionomy home page<br>
 [https://ionomy.com/news](https://ionomy.com/news) ION coin and the ionomy updates<br>
 [https://twitter.com/ionomics](https://twitter.com/ionomics) ionomics Twitter feed<br>
@@ -26,11 +30,10 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 [https://www.reddit.com/r/ionomy](https://www.reddit.com/r/ionomy) ionomy Reddit<br>
 [https://www.youtube.com/channel/UCGv83TrsLWS73jlhYFgIsnw](https://www.youtube.com/channel/UCGv83TrsLWS73jlhYFgIsnw) ionomy YouTube channel<br>
 [https://support.ionomy.com/hc](https://support.ionomy.com/hc) ionomy support Zendesk Help centre <br>
-[support@ionomy.com] Technical support is available 24 hours a day, 365 days a year.<br>
+[support@ionomy.com] Technical support is available 24 hours a day, 365 days a year.
 <br>
-
-**ionomy Community**
-
+### Community
+Keep up to date on our ionomy chat channels
 
 [https://twitter.com/ion_community](https://twitter.com/ion_community) ION coin  community Twitter feed<br>
 [https://twitter.com/ionbits](https://twitter.com/ionbits) ionomy news feed<br>
@@ -41,22 +44,50 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 
 **Please like, subscribe and share the above links and channels.**<br>
 
-**General Links** 
+### ION network statistics
 
-[http://ion.nodes4u.co/](http://ion.nodes4u.com/) ION Masternode Growth and Revenue (Credit to Mr [https://twitter.com/cryptodabbler](https://twitter.com/ion_community))<br>
+[http://ion.nodes4u.co/](http://ion.nodes4u.com/) ION Masternode Growth and Revenue (Credit to Mr 
 [https://masternodes.pro/stats/ion](https://masternodes.pro/stats/ion) Visual live Masternodes GUI (Credit to mnp_jason)<br>
 
-
-**BTC/ION Trading exchanges and markets**
+### BTC/ION Trading exchanges and markets
 
 [https://bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Bittrex Trading 
 exchange<br>
 [https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION](https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION) UpBit Trading 
 exchange<br>
+<br>
 
-<br>
-<br>
--
-This is the ionomy code, compiling and resource wiki, for the ionomy articles wiki visit:
+### ION coin core reference
+
+- [FAQ](#faq)
+- [User-Documentation](#user-documentation)
+    - [Gitian](#gitian)
+- [Developer-Documentation](#developer-documentation)
+- [Want to contribute to this Wiki?](#want-to-contribute-to-this-wiki)
+
+### FAQ
+- [How to backup my wallet and its data](https://github.com/cevap/ion/wiki/How-to-backup-my-wallet-and-its-data)
+- [How to generate onion address](https://github.com/cevap/ion/wiki/How-to-backup-my-wallet-and-its-data)
+- [Multisend](https://github.com/cevap/ion/wiki/Multisend)
+
+### User-Documentation
+- [Accounts-Explained](Accounts-Explained)
+- [Data-Directory](Data-Directory)
+- [Raw-Transactions](Raw-Transactions)
+- [Running-ION](Running-ION)
+
+#### Gitian
+- [Gitian Building](https://github.com/cevap/ion/wiki/gitian-building)
+  - [Gitian Building on Google Console](https://github.com/cevap/ion/wiki/gitian-building-setup-gitian-debian-Google-Console)
+
+### Developer-Documentation
+- [API-Calls-List](API-Calls-List)
+- [API-Reference-JSON-RPC](API-Reference-JSON-RPC)
+
+### Want to contribute to this Wiki?
+
+[Fork it and send a pull request.](https://github.com/ionomy/ion/ion.wiki)
+
+This is the ionomy code, compiling and resource wiki, for the ionomy reference articles wiki visit:
 
 [ionomy wiki](https://ionomy.wiki)
