@@ -1,6 +1,4 @@
-<p align="center">
-  <img width="460" height="340" src="https://ionomy.wiki/images/ion_wiki_logo-github.png">
-</p>
+
 
 ### Welcome to the ION GitHub wiki! - for all your digital currency, ION coin masternodes and gaming developers needs.
 
