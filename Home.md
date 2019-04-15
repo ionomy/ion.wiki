@@ -1,7 +1,9 @@
 <p align="center">
   <img width="460" height="340" src="https://ionomy.wiki/images/ion_wiki_logo-github.png">
 </p>
-### Welcome to the ION GitHub wiki! - for all your digital currency, ION coin masternodes and gaming developers needs.<br>
+
+### Welcome to the ION GitHub wiki! - for all your digital currency, ION coin masternodes and gaming developers needs.
+
 <br>
 The goal of ionomy.com is to make it easy for any user to discover digital currency. New users learn how our digital currency, called ION, works by using it on an intuitively designed platform. Mobile and desktop platforms make ION accessible to all users.<br>
 <br>
