@@ -8,7 +8,6 @@ The goal of ionomy.com is to make it easy for any user to discover digital curre
 
 A fully featured financial platform that’s easy to use. Web-based wallets for both ION and BTC, Dash, PIVX, SLX and WGR  make it a snap for users to store, send, and receive coin. The Alchemy cryptocurrency exchange makes it easy to trade and stock up on the order books there. 
 <br>
-
 <br>
 As with any Cryptocurrency, individuals can also store and stake their ION on local private (downloadable desktop and command console) client wallets outside the platform on any major operating system. Intermediate and advanced users with 20,000 ION can host Masternodes” locally on their own machines. These Masternodes help secure the network and are rewarded with ION for that work. Hosted Masternodes for DASH, ION, PIVX, WGR and SLX are available on the ionomy portal, setup is easy and after depositing the collateral required and confirmed, with just a couple of clicks they are up and running in minutes with the payout rewards deposited straight into your ionomy wallet for use.*
 <br><br>
@@ -17,8 +16,33 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 
 ### Gaming
 
-The ionomy makes it easy for third party and indie game devs to integrate right into the ionomy economy with the Game Grid suite of developer dashboard and API Tools.  https://gamegrid.network <br> <br>If your an avid gamer, weekly gaming tournaments to win ION cryptocurrency are taking part right now with the three games available from ionomy Studios, get involved now and see if you can make it onto the leaderboards and win real cash paid directly into your ionomy portal wallet; details are below.
-<br>
+The ionomy makes it easy for third party and indie game devs to integrate right into the ionomy economy with the Game Grid suite of developer dashboard and API Tools.  https://gamegrid.network <br> <br>If your an avid gamer, weekly gaming tournaments to win ION cryptocurrency are taking part right now with the three games available from ionomy Studios, get involved now and see if you can make it onto the leaderboards and win real cash paid directly into your ionomy portal wallet. Download the games from the relevant to your device app stores:
+
+### Crypto Gravity v2.0<br><br>
+
+![Crypto Gravity](https://ionomy.wiki/images/CryptoGravityv2_Gameplay.gif)<br>
+
+This was the very first game from ionomy Studios! It has been totally rebuilt and just re-released, the weekly tournaments are in full flow, get involved now to try to get on the leaderboards and win real cash prizes!
+
+iOS:  [[https://itunes.apple.com/us/app/crypto-gravity/id1159880440]]<br>
+Android: [[https://play.google.com/store/apps/details?id=com.ionomy.cryptogravity&hl=en_US]]
+
+### Offroad Heat <br><br>
+
+![Offroad Heat](https://ionomy.wiki/images/OffroadHeat_Gameplay.gif)<br>
+
+
+
+
+
+Offroad Heat homepage - [[https://offroadheat.com]] <br>
+Offroad Heat  - Android: [[https://play.google.com/store/apps/details?id=com.ionomy.heat]]<br>
+Offroad Heat  - iOS: %newwin% [[https://itunes.apple.com/us/app/offroad-heat/id1337277463]] <br>
+
+### The Moon or Bust'<br><br>
+The Moon or Bust - Android - [[https://play.google.com/store/apps/details?id=com.ionomy.tmob]]<br> 
+The Moon or Bust - iOS - [[https://itunes.apple.com/us/app/the-moon-or-bust/id1293644045]] 
+<br><br>
 ### Social media and info
 News and updates from around the ionomy
 <br>
