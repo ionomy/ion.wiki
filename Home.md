@@ -58,33 +58,6 @@ exchange<br>
 exchange<br>
 <br>
 
-### ION coin core reference
-
-- [FAQ](#faq)
-- [User-Documentation](#user-documentation)
-    - [Gitian](#gitian)
-- [Developer-Documentation](#developer-documentation)
-- [Want to contribute to this Wiki?](#want-to-contribute-to-this-wiki)
-
-### FAQ
-- [How to backup my wallet and its data](https://github.com/cevap/ion/wiki/How-to-backup-my-wallet-and-its-data)
-- [How to generate onion address](https://github.com/cevap/ion/wiki/How-to-backup-my-wallet-and-its-data)
-- [Multisend](https://github.com/cevap/ion/wiki/Multisend)
-
-### User-Documentation
-- [Accounts-Explained](Accounts-Explained)
-- [Data-Directory](Data-Directory)
-- [Raw-Transactions](Raw-Transactions)
-- [Running-ION](Running-ION)
-
-#### Gitian
-- [Gitian Building](https://github.com/cevap/ion/wiki/gitian-building)
-  - [Gitian Building on Google Console](https://github.com/cevap/ion/wiki/gitian-building-setup-gitian-debian-Google-Console)
-
-### Developer-Documentation
-- [API-Calls-List](API-Calls-List)
-- [API-Reference-JSON-RPC](API-Reference-JSON-RPC)
-
 ### Want to contribute to this Wiki?
 
 [Fork it and send a pull request.](https://github.com/ionomy/ion/ion.wiki)
