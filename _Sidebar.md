@@ -14,15 +14,15 @@
 
 [ION Masternode FAQ](https://github.com/ionomy/ion/wiki/Masternode-FAQ)
 
-[HOW TO: Setup ION remote Masternode with Ububtu remote and local QT wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-remote-Masternode-with-Ububtu-remote-and-local-QT-wallet)
+[HOW TO: Setup ION remote Masternode with Ububtu remote and local QT wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-remote-Masternode-with-Ububtu-remote-and-local-QT-wallet)<br>
 
-**ION coin core reference**<br>
+**ION coin core reference**<br><br>
 [FAQ](#faq)<br><br>
 [User-Documentation](#user-documentation)<br><br>
 [Gitian](#gitian)<br><br>
 [Developer-Documentation](#developer-documentation)<br><br>
 
-**FAQ**<br><br>
+**General FAQ**<br><br>
 [How to backup my wallet and its data](https://github.com/cevap/ion/wiki/How-to-backup-my-wallet-and-its-data)<br><br>
 [How to: backup ION coin blockchain database](https://support.ionomy.com/hc/en-us/articles/360017731391-How-to-backup-ION-coin-blockchain-database)<br><br>
 [HOW TO: Export Private Keys from **OLD** ion QT](https://github.com/ionomy/ion/wiki/HOW-TO:-Export-Private-Keys-from-**OLD**-ion-QT)<br><br>
