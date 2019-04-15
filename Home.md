@@ -33,10 +33,10 @@ Android: [[https://play.google.com/store/apps/details?id=com.ionomy.cryptogravit
 ![Offroad Heat](https://ionomy.wiki/images/OffroadHeat_Gameplay.gif)<br>
 
 Offroad Heat homepage - [[https://offroadheat.com]] <br>
-Offroad Heat  - Android: [[https://play.google.com/store/apps/details?id=com.ionomy.heat]]<br>
-Offroad Heat  - iOS: %newwin% [[https://itunes.apple.com/us/app/offroad-heat/id1337277463]] <br>
+Offroad Heat - Android: [[https://play.google.com/store/apps/details?id=com.ionomy.heat]]<br>
+Offroad Heat - iOS: [https://itunes.apple.com/us/app/offroad-heat/id1337277463]] <br>
 
-### The Moon or Bust'<br><br>
+### The Moon or Bust<br><br>
 The Moon or Bust - Android - [[https://play.google.com/store/apps/details?id=com.ionomy.tmob]]<br> 
 The Moon or Bust - iOS - [[https://itunes.apple.com/us/app/the-moon-or-bust/id1293644045]] 
 <br><br>
