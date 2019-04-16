@@ -36,6 +36,9 @@
 
 **Gitian**<br><br>
 [Gitian Building](Gitian-building)<br><br>
+[Gitian-building-create-VM-Debian](Gitian-building-create-VM-Debian)<br><br>
+
+
 [Gitian Building on Google Console](Gitian Building on Google Console)<br><br>
 
 **Developer-Documentation**<br><br>
