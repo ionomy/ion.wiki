@@ -24,7 +24,6 @@
 [How to generate an onion privacy address](https://github.com/ionomy/ion/wiki/How-to-generate-an-onion-privacy-address)
 <br><br>
 [How to: backup ION coin blockchain database](https://support.ionomy.com/hc/en-us/articles/360017731391-How-to-backup-ION-coin-blockchain-database)<br><br>
-[HOW TO: Export Private Keys from **OLD** ion QT](https://github.com/ionomy/ion/wiki/HOW-TO:-Export-Private-Keys-from-**OLD**-ion-QT)<br><br>
 [HOW TO: Import private key to ION 3.0 Wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Import-private-key-to-ION-3.0-Wallet) <br><br>
 [Multisend](https://github.com/cevap/ion/wiki/Multisend)<br><br>
 
@@ -37,9 +36,14 @@
 **Gitian**<br><br>
 [Gitian Building](Gitian-building)<br><br>
 [Gitian-building-create-VM-Debian](Gitian-building-create-VM-Debian)<br><br>
-
-
-[Gitian Building on Google Console](Gitian Building on Google Console)<br><br>
+[Gitian-building-create-Debian-VMware](Gitian-building-create-Debian-VMware)<br><br>
+[Gitian-building-create-VM-Fedora](Gitian-building-create-VM-Fedora)<br><br>
+[Gitian-building-setup-Gitian-Debian](Gitian-building-setup-Gitian-Debian)<br><br>
+[Gitian-building-setup-Gitian-Debian-Google-Console](Gitian-building-setup-Gitian-Debian-Google-Console)<br><br>
+[Gitian-building-setup-Gitian-Debian-Google-Console-Create-instance-template](Gitian-building-setup-Gitian-Debian-Google-Console-Create-instance-template)<br><br>
+[Gitian-building-setup-Gitian-Debian-Google-Console-Create-VM-from-template](Gitian-building-setup-Gitian-Debian-Google-Console-Create-VM-from-template)<br><br>
+[Gitian-building-setup-Gitian-Fedora](Gitian-building-setup-Gitian-Fedora)
+<br><br>
 
 **Developer-Documentation**<br><br>
 [API-Calls-List](API-Calls-List)<br><br>
