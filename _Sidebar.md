@@ -30,7 +30,7 @@
 
 **User-Documentation**<br><br>
 [Accounts-Explained](Accounts-Explained)<br><br>
-[Data-Directory](Data-Directory)<br><br>
+[ION-coin-Data-Directory](ION-coin-Data-Directory)<br><br>
 [Raw-Transactions](Raw-Transactions)<br><br>
 [Running-ION](Running-ION)<br><br>
 
