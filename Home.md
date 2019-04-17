@@ -15,6 +15,7 @@ A fully featured financial platform that’s easy to use. Web-based wallets for 
 <br>
 As with any Cryptocurrency, individuals can also store and stake their ION on local private (downloadable desktop and command console) client wallets outside the platform on any major operating system. Intermediate and advanced users with 20,000 ION can host Masternodes” locally on their own machines. These Masternodes help secure the network and are rewarded with ION for that work. Hosted Masternodes for DASH, ION, PIVX, WGR and SLX are available on the ionomy portal, setup is easy and after depositing the collateral required and confirmed, with just a couple of clicks they are up and running in minutes with the payout rewards deposited straight into your ionomy wallet for use.*
 <br><br>
+If you do not have the full collateral to fill an ionomy hosted masternode, you can participate in the DASHSX, IONSX and PIVXSX markets and sharenodes, by exchanging for the differing coins shares, you can then start earning reward payouts - these are then deposited straight into your ionomy.com dashboard wallet. ionomy hosted Sharenodes are simple to setup and free to use, there is a small fee for their usage (on scrapes).  
 
 *_The different coin masternodes blockchains and networks reward structures (and masternodes onlines) vary with their payouts, some are daily, some can take a week or more before rewards are gained._
 
@@ -24,7 +25,7 @@ The ionomy makes it easy for third party and indie game devs to integrate right 
 
 ### Crypto Gravity v2.0<br><br>
 
-![Crypto Gravity](https://ionomy.wiki/images/CryptoGravityv2_Gameplay.gif)<br>
+![Crypto Gravity](https://ionomy.wiki/images/CryptoGravityv2.gif)<br>
 
 This was the very first game from ionomy Studios! It has been totally rebuilt and just re-released, the weekly tournaments are in full flow, get involved now to try to get on the leaderboards and win real cash prizes!
 
