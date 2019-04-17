@@ -2,7 +2,7 @@
   <img width="460" height="340" src="https://ionomy.wiki/images/ion_wiki_logo-Github2.png">
 </p>
 
-### Welcome to the ION GitHub wiki! - for all your digital currency, ION coin masternodes and gaming developers needs.
+### Welcome to the ION GitHub wiki! - for all your ION coin digital currency, masternodes and gaming developers needs.
 
 <br>
 The goal of ionomy.com is to make it easy for any user to discover digital currency. New users learn how our digital currency, called ION, works by using it on an intuitively designed platform. Mobile and desktop platforms make ION accessible to all users.<br>
@@ -25,9 +25,9 @@ The ionomy makes it easy for third party and indie game devs to integrate right 
 
 ### Crypto Gravity v2.0<br><br>
 
-![Crypto Gravity](https://ionomy.wiki/images/CryptoGravityv2.gif)<br>
+![Crypto Gravity](https://ionomy.wiki/images/CryptoGravity2.jpg)<br>
 
-This was the very first game from ionomy Studios! It has been totally rebuilt and just re-released, the weekly tournaments are in full flow, get involved now to try to get on the leaderboards and win real cash prizes!
+This was the very first game from ionomy Studios! It has been totally and entirely rebuilt and just re-released, the weekly tournaments are in full flow, get involved now to try to get on the leaderboards and win real cash prizes!
 
 iOS: [[https://itunes.apple.com/us/app/crypto-gravity/id1159880440]]<br>
 Android: [[https://play.google.com/store/apps/details?id=com.ionomy.cryptogravity&hl=en_US]]
