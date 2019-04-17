@@ -45,15 +45,18 @@
 [Gitian-building-setup-Gitian-Fedora](Gitian-building-setup-Gitian-Fedora)
 <br><br>
 
-**Developer-Documentation**<br><br>
-[API-Calls-List](API-Calls-List)<br><br>
-[API-Reference-JSON-RPC](API-Reference-JSON-RPC)<br><br>
-
 **Zerocoin**<br><br>
 [HOW TO: Convert Zerocoin xION to ION](https://github.com/ionomy/ion/wiki/HOW-TO:-Convert-xION-to-ION)<br><br>
 [How to: Backup and restore xION Zerocoin private seed](https://support.ionomy.com/hc/en-us/articles/360018387931-How-to-Backup-and-restore-xION-Zerocoin-private-seed)<br><br>
 
-**ionomy extra info**<br>
+**Developer-Documentation**<br><br>
+[API-Calls-List](API-Calls-List)<br><br>
+[API-Reference-JSON-RPC](API-Reference-JSON-RPC)<br><br>
+
+**Weekly Play to Win ION coin mobile gaming tournaments**<br><br>
+[How do I get involved](https://ionomy.wiki/pmwiki.php?n=Site.PlayToWinION)<br><br>
+
+**ionomy extra info**<br><br>
 [ionomy Support Help Centre](https://support.ionomy.com/hc/)<br><br>
 [ionomy web links and info](https://support.ionomy.com/hc/en-us/articles/360023244471-ionomy-web-links-and-info)<br><br>
 [ION coin Technical Whitepaper](https://github.com/ionomy/ion/wiki/ION-Technical-Whitepaper)<br><br>
