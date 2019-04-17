@@ -54,7 +54,7 @@ News and updates from around the ionomy
 [https://twitter.com/ionomySupport](https://twitter.com/ionomySupport) ionomy technical support (Twitter)<br>
 [https://www.facebook.com/ionomy](https://www.facebook.com/ionomy) ionomy Facebook<br>
 [https://www.reddit.com/r/ionomy](https://www.reddit.com/r/ionomy) ionomy Reddit<br>
-[https://www.youtube.com/channel/UCGv83TrsLWS73jlhYFgIsnw](https://www.youtube.com/channel/UCGv83TrsLWS73jlhYFgIsnw) ionomy YouTube channel<br>
+[https://www.youtube.com/ionomy](https://www.youtube.com/ionomy) ionomy YouTube channel<br>
 [https://support.ionomy.com/hc](https://support.ionomy.com/hc) ionomy support Zendesk Help centre <br>
 [support@ionomy.com] Technical support is available 24 hours a day, 365 days a year.
 <br>
