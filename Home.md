@@ -25,8 +25,6 @@ The ionomy makes it easy for third party and indie game devs to integrate right 
 
 ### Crypto Gravity v2.0<br><br>
 
-![Crypto Gravity](https://ionomy.wiki/images/CryptoGravity2.jpg)<br>
-
 This was the very first game from ionomy Studios! It has been totally and entirely rebuilt and just re-released, the weekly tournaments are in full flow, get involved now to try to get on the leaderboards and win real cash prizes!
 
 iOS: [[https://itunes.apple.com/us/app/crypto-gravity/id1159880440]]<br>
@@ -60,7 +58,7 @@ News and updates from around the ionomy
 [support@ionomy.com] Technical support is available 24 hours a day, 365 days a year.
 <br>
 ### Community
-Keep up to date on our ionomy chat channels
+Keep up to date on the ionomy chat and social media channels
 
 [https://twitter.com/ion_community](https://twitter.com/ion_community) ION coin  community Twitter feed<br>
 [https://twitter.com/ionbits](https://twitter.com/ionbits) ionomy news feed<br>
