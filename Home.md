@@ -43,7 +43,7 @@ Offroad Heat - iOS: [[https://itunes.apple.com/us/app/offroad-heat/id1337277463]
 
 ### The Moon or Bust<br><br>
 
-Can you get to the moon? Launch your rocket and see how far you can get avoiding the air/space traffic and dangerous space debris.. This is no different from the weekly standings and ongoing gaming tournaments to win ION coin directly into your ionomy account so get installed, link your ionomy account and play to win!
+Can you get to the moon? Launch your rocket and see how far you can get avoiding the air/space traffic and dangerous space debris.. This is no different from the weekly standings and ongoing gaming tournaments to win ION coin directly into your ionomy account - so get installed, link your ionomy account and play to win!
 
 The Moon or Bust - Android - [[https://play.google.com/store/apps/details?id=com.ionomy.tmob]]<br> 
 The Moon or Bust - iOS - [[https://itunes.apple.com/us/app/the-moon-or-bust/id1293644045]] 
