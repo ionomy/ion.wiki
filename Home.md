@@ -25,7 +25,7 @@ The ionomy makes it easy for third party and indie game devs to integrate right 
 
 ### Crypto Gravity v2.0<br><br>
 
-This was the very first game from ionomy Studios! It has been totally and entirely rebuilt and just re-released, the weekly tournaments are in full flow, get involved now to try to get on the leaderboards and win real cash prizes!
+This was the very first game from ionomy Studios! It has been totally and entirely rebuilt and just re-released. A platform jumper game with Grav as the star, tackling robots and jumping the platforms to complete the level in the best time - the weekly tournaments are in full flow, get involved now to try to get on the leaderboards and win real cash prizes!
 
 iOS: [[https://itunes.apple.com/us/app/crypto-gravity/id1159880440]]<br>
 Android: [[https://play.google.com/store/apps/details?id=com.ionomy.cryptogravity&hl=en_US]]
@@ -33,6 +33,8 @@ Android: [[https://play.google.com/store/apps/details?id=com.ionomy.cryptogravit
 
 ### OffroadHeat <br><br>
 
+Race others in offroad trucks across racetracks all over the world to compete to get on the weekly tournament leaderboards in the play to win gaming events.
+ 
 ![Offroad Heat](https://ionomy.wiki/images/OffroadHeat_Gameplay.gif)<br>
 
 Offroad Heat homepage - [[https://offroadheat.com]] <br>
@@ -40,6 +42,9 @@ Offroad Heat - Android: [[https://play.google.com/store/apps/details?id=com.iono
 Offroad Heat - iOS: [[https://itunes.apple.com/us/app/offroad-heat/id1337277463]] <br>
 
 ### The Moon or Bust<br><br>
+
+Can you get to the moon? Launch your rocket and see how far you can get avoiding the air/space traffic and dangerous space debris.. This is no different from the weekly standings and ongoing gaming tournaments to win ION coin directly into your ionomy account so get installed, link your ionomy account and play to win!
+
 The Moon or Bust - Android - [[https://play.google.com/store/apps/details?id=com.ionomy.tmob]]<br> 
 The Moon or Bust - iOS - [[https://itunes.apple.com/us/app/the-moon-or-bust/id1293644045]] 
 <br><br>
