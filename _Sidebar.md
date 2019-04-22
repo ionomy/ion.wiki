@@ -13,8 +13,13 @@
 **ION Masternodes**
 
 [ION Masternode FAQ](https://github.com/ionomy/ion/wiki/Masternode-FAQ)
-
 [HOW TO: Setup ION remote Masternode with Ububtu remote and local QT wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-remote-Masternode-with-Ububtu-remote-and-local-QT-wallet)<br>
+
+**ionomy Sharenodes**
+
+[ionomy Zendesk hosted Sharenodes and dedicated Masternodes FAQ](https://support.ionomy.com/hc/en-us/sections/115001435487-ionomy-com-Hosted-Sharenodes-and-dedicated-Masternodes)<br>
+
+
 
 **General FAQ**<br><br>
 [How to backup my wallet and its data](https://github.com/ionomy/ion/wiki/How-to-backup-my-wallet-and-its-data)<br><br>
