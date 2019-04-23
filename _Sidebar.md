@@ -6,7 +6,7 @@
 
 [HOW TO: Compile the ION QT wallet on Ubuntu](https://github.com/ionomy/ion/wiki/HOW-TO:-Compile-the-ION-QT-wallet-on-Ubuntu)
 
-**Snap installs**
+**Snapcraft installs**
 
 [Install ION client in a snap](https://snapcraft.io/ioncore)
 
