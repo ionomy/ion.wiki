@@ -31,11 +31,10 @@ The ionomy makes it easy for third party and indie game devs to integrate right 
 ![ionomy gaming tournaments](http://ionomy.wiki/images/header_images_ionomy_gaming_tournaments6.png)
 <br><br> 
 
-If your an avid gamer, weekly gaming tournaments to win ION cryptocurrency are taking part right now with the three games available from ionomy Studios, get involved now and see if you can make it onto the leaderboards and win real cash paid directly into your ionomy portal wallet. <br><br>
-
-
-![crypto gravity 2](http://ionomy.wiki/images/titleheaders_cryptogravityv2.png)<br><br>
-
+If your an avid gamer, weekly gaming tournaments to win ION cryptocurrency are taking part right now with the three games available from ionomy Studios, get involved now and see if you can make it onto the leaderboards and win real cash paid directly into your ionomy portal wallet. 
+<br><br>
+![crypto gravity 2](http://ionomy.wiki/images/titleheaders_cryptogravityv2.png)#
+<br><br>
 This was the very first game from ionomy Studios! It has been totally and entirely rebuilt and just re-released. A platform jumper game with Grav as the star, tackling robots and jumping the platforms to complete the level in the best time - the weekly tournaments are in full flow, get involved now to try to get on the leaderboards and win real cash prizes!
 
 iOS: [[https://itunes.apple.com/us/app/crypto-gravity/id1159880440]]<br>
