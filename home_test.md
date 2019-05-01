@@ -8,21 +8,31 @@
 The goal of ionomy.com is to make it easy for any user to discover digital currency. New users learn how our digital currency, called ION, works by using it on an intuitively designed platform. Mobile and desktop platforms make ION accessible to all users.<br>
 <br>
 
-![ionomy portal](http://ionomy.wiki/images/titleheaders_ionomyportalv3.png)
+![ionomy portal](http://ionomy.wiki/images/header_images_ionomy_portal2.png)
 <br>
 
 A fully featured financial platform that’s easy to use. Web-based wallets for both ION and BTC, Dash, PIVX, SLX and WGR  make it a snap for users to store, send, and receive coin. The Alchemy cryptocurrency exchange makes it easy to trade and stock up on the order books there. 
 <br>
 <br>
+![ionomy masternodes](http://ionomy.wiki/images/header_images_ionomy_masternodes.png)
+<br><br>
 As with any Cryptocurrency, individuals can also store and stake their ION on local private (downloadable desktop and command console) client wallets outside the platform on any major operating system. Intermediate and advanced users with 20,000 ION can host Masternodes” locally on their own machines. These Masternodes help secure the network and are rewarded with ION for that work. Hosted Masternodes for DASH, ION, PIVX, WGR and SLX are available on the ionomy portal, setup is easy and after depositing the collateral required and confirmed, with just a couple of clicks they are up and running in minutes with the payout rewards deposited straight into your ionomy wallet for use.*
+<br><br>
+![ionomy sharenodes](http://ionomy.wiki/images/header_images_ionomy_sharenodes2.png)
 <br><br>
 If you do not have the full collateral to fill an ionomy hosted masternode, you can participate in the DASHSX, IONSX and PIVXSX markets and sharenodes, by exchanging for the differing coins shares, you can then start earning reward payouts - these are then deposited straight into your ionomy.com dashboard wallet. ionomy hosted Sharenodes are simple to setup and free to use, there is a small fee for their usage (on scrapes).  
 
 *_The different coin masternodes blockchains and networks reward structures (and masternodes onlines) vary with their payouts, some are daily, some can take a week or more before rewards are gained._
 
-### Gaming
+![Gaming with ionomy](http://ionomy.wiki/images/header_images_gaming_with_ionomy.png)
+<br><br>
+The ionomy makes it easy for third party and indie game devs to integrate right into the ionomy economy with the Game Grid suite of developer dashboard and API Tools.  https://gamegrid.network <br> <br>
 
-The ionomy makes it easy for third party and indie game devs to integrate right into the ionomy economy with the Game Grid suite of developer dashboard and API Tools.  https://gamegrid.network <br> <br>If your an avid gamer, weekly gaming tournaments to win ION cryptocurrency are taking part right now with the three games available from ionomy Studios, get involved now and see if you can make it onto the leaderboards and win real cash paid directly into your ionomy portal wallet. <br><br>
+![ionomy gaming tournaments](http://ionomy.wiki/images/header_images_ionomy_gaming_tournaments6.png)
+<br><br> 
+
+If your an avid gamer, weekly gaming tournaments to win ION cryptocurrency are taking part right now with the three games available from ionomy Studios, get involved now and see if you can make it onto the leaderboards and win real cash paid directly into your ionomy portal wallet. <br><br>
+
 
 ![crypto gravity 2](http://ionomy.wiki/images/titleheaders_cryptogravityv2.png)<br><br>
 
