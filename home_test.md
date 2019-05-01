@@ -40,26 +40,24 @@ This was the very first game from ionomy Studios! It has been totally and entire
 
 iOS: [[https://itunes.apple.com/us/app/crypto-gravity/id1159880440]]<br>
 Android: [[https://play.google.com/store/apps/details?id=com.ionomy.cryptogravity&hl=en_US]]
-
-
-### OffroadHeat <br><br>
-
+<br><br>
+![ionomy Offroad Heat](http://ionomy.wiki/images/header_images_offroad_heat_ionomy.png)
+<br><br> 
 Race others in offroad trucks across racetracks all over the world to compete to get on the weekly tournament leaderboards in the play to win gaming events.
- 
-![Offroad Heat](https://ionomy.wiki/images/OffroadHeat_Gameplay.gif)<br>
 
 Offroad Heat homepage - [[https://offroadheat.com]] <br>
 Offroad Heat - Android: [[https://play.google.com/store/apps/details?id=com.ionomy.heat]]<br>
 Offroad Heat - iOS: [[https://itunes.apple.com/us/app/offroad-heat/id1337277463]] <br>
-
-### The Moon or Bust<br><br>
-
+<br><br>
+![The Moon or Bust](http://ionomy.wiki/images/header_images_the_moon_or_bust.png)
+<br><br> 
 Can you get to the moon? Launch your rocket and see how far you can get avoiding the air/space traffic and dangerous space debris.. This is no different from the weekly standings and ongoing gaming tournaments to win ION coin directly into your ionomy account - so get installed, link your ionomy account and play to win!
 
 The Moon or Bust - Android - [[https://play.google.com/store/apps/details?id=com.ionomy.tmob]]<br> 
 The Moon or Bust - iOS - [[https://itunes.apple.com/us/app/the-moon-or-bust/id1293644045]] 
 <br><br>
-### Social media and info
+![Social media and info](http://ionomy.wiki/images/header_images_ionomy_social_media_and_info2.png)
+<br><br> 
 News and updates from around the ionomy
 <br>
 <br>
@@ -73,8 +71,9 @@ News and updates from around the ionomy
 [https://www.youtube.com/ionomy](https://www.youtube.com/ionomy) ionomy YouTube channel<br>
 [https://support.ionomy.com/hc](https://support.ionomy.com/hc) ionomy support Zendesk Help centre <br>
 [support@ionomy.com] Technical support is available 24 hours a day, 365 days a year.
-<br>
-### Community
+<br><br>
+![ionomy community](http://ionomy.wiki/images/header_images_ionomy_community4.png)
+<br><br> 
 Keep up to date on the ionomy chat and social media channels
 
 [https://twitter.com/ion_community](https://twitter.com/ion_community) ION coin  community Twitter feed<br>
@@ -84,15 +83,15 @@ Keep up to date on the ionomy chat and social media channels
 [https://discord.gg/v2AQhpg](https://discord.gg/v2AQhpg) ION Discord chat channels<br>
 [https://t.me/ionomy](https://t.me/ionomy) ION Telegram Group <br>
 
-**Please like, subscribe and share the above links and channels.**<br>
-
-### ION network statistics
-
+**Please like, subscribe and share the above links and channels.**
+<br><br>
+![ION network statistics](http://ionomy.wiki/images/header_images_ion_network_statistics.png)
+<br><br> 
 [http://ion.nodes4u.co/](http://ion.nodes4u.com/) ION Masternode Growth and Revenue<br>
-[https://masternodes.pro/stats/ion](https://masternodes.pro/stats/ion) Visual live Masternodes GUI <br>
-
-### BTC/ION Trading exchanges and markets
-
+[https://masternodes.pro/stats/ion](https://masternodes.pro/stats/ion) Visual live Masternodes GUI
+<br><br>
+![Trading markets and exchanges](http://ionomy.wiki/images/header_images_ionomy_trading_markets_and_exchanges3.png)
+<br><br> 
 [https://bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Bittrex Trading 
 exchange<br>
 [https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION](https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION) UpBit Trading 
