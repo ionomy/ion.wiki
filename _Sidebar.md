@@ -66,6 +66,7 @@
 [How do I get involved](https://ionomy.wiki/pmwiki.php?n=Site.PlayToWinION)<br><br>
 
 **ionomy extra info**<br><br>
+[XDM DarkMatter IEO](https://darkmatter.info)<br><br>
 [ionomy Support Help Centre](https://support.ionomy.com/hc/)<br><br>
 [ionomy web links and info](https://support.ionomy.com/hc/en-us/articles/360023244471-ionomy-web-links-and-info)<br><br>
 [ION coin Technical Whitepaper](https://github.com/ionomy/ion/wiki/ION-Technical-Whitepaper)<br><br>
