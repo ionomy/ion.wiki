@@ -22,8 +22,22 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 <br><br>
 If you do not have the full collateral to fill an ionomy hosted masternode, you can participate in the DASHSX, IONSX and PIVXSX markets and sharenodes, by exchanging for the differing coins shares, you can then start earning reward payouts - these are then deposited straight into your ionomy.com dashboard wallet. ionomy hosted Sharenodes are simple to setup and free to use, there is a small fee for their usage (on scrapes).  
 
-*_The different coin masternodes blockchains and networks reward structures (and masternodes onlines) vary with their payouts, some are daily, some can take a week or more before rewards are gained._
+*_The different coin masternodes blockchains and networks reward structures (and masternodes onlines) vary with their payouts, some are daily, some can take a week or more before rewards are gained.
+<br><br>
+![XDM Dark Matter Token](https://ionomy.wiki/images/header_images_xdm_darkmatter_token.png)
+<br><br>
+XDM is the first on chain token for the ION blockchain, it is a deflationary store of value asset, a small total supply of just 71,000 tokens are available, the Initial Exchange Offering is live now on https://ionomy.com 
 
+**Website:** https://darkmatter.info
+<br>
+**Initial Exchange Offering:** https://ionomy.com/en/markets/ion-xdm 
+<br>
+**Twitter:** https://twitter.com/inflationsucks
+<br>
+**Facebook:** https://www.facebook.com/Dark-Matter-Money-1855613344506587
+<br>
+**GitHub:** https://github.com/DeflationLabs
+<br><br>
 ![Gaming with ionomy](http://ionomy.wiki/images/header_images_gaming_with_ionomy.png)
 <br><br>
 The ionomy makes it easy for third party and indie game devs to integrate right into the ionomy economy with the Game Grid suite of developer dashboard and API Tools.  https://gamegrid.network <br> <br>
