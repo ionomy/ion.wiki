@@ -77,7 +77,7 @@ News and updates from around the ionomy
 [https://ionomy.com](https://ionomy.com) ionomy home page<br>
 [https://news.ionomy.com](https://news.ionomy.com) ION coin and the ionomy updates<br>
 [https://twitter.com/ionomics](https://twitter.com/ionomics) ionomics Twitter feed<br>
-[https://medium.com/@ionomy](https://medium.com/@ionomy)ionomy medium articles<br>
+[https://medium.com/@ionomy](https://medium.com/@ionomy) ionomy medium articles<br>
 [https://twitter.com/ionomySupport](https://twitter.com/ionomySupport) ionomy technical support (Twitter)<br>
 [https://www.facebook.com/ionomy](https://www.facebook.com/ionomy) ionomy Facebook<br>
 [https://www.reddit.com/r/ionomy](https://www.reddit.com/r/ionomy) ionomy Reddit<br>
