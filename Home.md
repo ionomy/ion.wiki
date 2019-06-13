@@ -112,7 +112,7 @@ exchange<br><br>
 [https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION](https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION) UpBit Trading 
 exchange<br>
 <br>
-[https://ionomy.com/en/markets/btc-ion](https://ionomy.com/en/markets/btc-ion)<br>
+[https://ionomy.com/en/markets/btc-ion](https://ionomy.com/en/markets/btc-ion)<br> ionomy Trading exchange and markets
 
 ### Want to contribute to this Wiki?
 
