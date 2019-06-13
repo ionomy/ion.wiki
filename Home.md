@@ -95,6 +95,7 @@ Keep up to date on the ionomy chat and social media channels
 [https://twitter.com/ionmadness](https://twitter.com/ionmadness) ionmadness commentary<br>
 [https://discord.gg/v2AQhpg](https://discord.gg/v2AQhpg) ION Discord chat channels<br>
 [https://t.me/ionomy](https://t.me/ionomy) ION Telegram Group <br>
+[https://soundcloud.com/mpomy](https://soundcloud.com/mpomy) ionomy podcasts<br>
 
 **Please like, subscribe and share the above links and channels.**
 <br><br>
