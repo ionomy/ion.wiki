@@ -108,7 +108,7 @@ Keep up to date on the ionomy chat and social media channels
 <br><br> 
 [https://bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Bittrex Trading 
 exchange<br><br>
-[https://international.bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Bittrex Trading 
+[https://international.bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Bittrex Trading exchange (International) 
 
 [https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION](https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION) UpBit Trading 
 exchange<br>
