@@ -106,10 +106,13 @@ Keep up to date on the ionomy chat and social media channels
 ![Trading markets and exchanges](http://ionomy.wiki/images/header_images_ionomy_trading_markets_and_exchanges3.png)
 <br><br> 
 [https://bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Bittrex Trading 
-exchange<br>
+exchange<br><br>
+[https://international.bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Bittrex Trading 
+
 [https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION](https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION) UpBit Trading 
 exchange<br>
 <br>
+[https://ionomy.com/en/markets/btc-ion](https://ionomy.com/en/markets/btc-ion)<br>
 
 ### Want to contribute to this Wiki?
 
