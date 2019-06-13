@@ -114,6 +114,12 @@ exchange<br>
 <br>
 [https://ionomy.com/en/markets/btc-ion](https://ionomy.com/en/markets/btc-ion)<br> ionomy Trading exchange and markets
 
+## Coin development and wallet releases
+
+[https://github.com/ionomy/ion/releases](https://github.com/ionomy/ion/releases) ionomy official wallet releases 
+
+[https://github.com/cevap/ion](https://github.com/cevap/ion) ION Core coin development <br><br>
+
 ### Want to contribute to this Wiki?
 
 [Fork it and send a pull request.](https://github.com/ionomy/ion/ion.wiki)
