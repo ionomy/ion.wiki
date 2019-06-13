@@ -51,23 +51,23 @@ If your an avid gamer, weekly gaming tournaments to win ION cryptocurrency are t
 <br><br>
 This was the very first game from ionomy Studios! It has been totally and entirely rebuilt and just re-released. A platform jumper game with Grav as the star, tackling robots and jumping the platforms to complete the level in the best time - the weekly tournaments are in full flow, get involved now to try to get on the leaderboards and win real cash prizes!
 
-iOS: [[https://itunes.apple.com/us/app/crypto-gravity/id1159880440]]<br>
-Android: [[https://play.google.com/store/apps/details?id=com.ionomy.cryptogravity&hl=en_US]]
+**iOS**: [[https://itunes.apple.com/us/app/crypto-gravity/id1159880440]]<br>
+**Android:** [[https://play.google.com/store/apps/details?id=com.ionomy.cryptogravity&hl=en_US]]
 <br><br>
 ![ionomy Offroad Heat](http://ionomy.wiki/images/header_images_offroad_heat_ionomy.png)
 <br><br> 
 Race others in offroad trucks across racetracks all over the world to compete to get on the weekly tournament leaderboards in the play to win gaming events.
 
-Offroad Heat homepage - [[https://offroadheat.com]] <br>
-Offroad Heat - Android: [[https://play.google.com/store/apps/details?id=com.ionomy.heat]]<br>
-Offroad Heat - iOS: [[https://itunes.apple.com/us/app/offroad-heat/id1337277463]] <br>
+**Offroad Heat homepage:** - [[https://offroadheat.com]] <br>
+**Offroad Heat - Android:** [[https://play.google.com/store/apps/details?id=com.ionomy.heat]]<br>
+**Offroad Heat - iOS:** [[https://itunes.apple.com/us/app/offroad-heat/id1337277463]] <br>
 <br><br>
 ![The Moon or Bust](http://ionomy.wiki/images/header_images_the_moon_or_bust.png)
 <br><br> 
 Can you get to the moon? Launch your rocket and see how far you can get avoiding the air/space traffic and dangerous space debris.. This is no different from the weekly standings and ongoing gaming tournaments to win ION coin directly into your ionomy account - so get installed, link your ionomy account and play to win!
 
-The Moon or Bust - Android - [[https://play.google.com/store/apps/details?id=com.ionomy.tmob]]<br> 
-The Moon or Bust - iOS - [[https://itunes.apple.com/us/app/the-moon-or-bust/id1293644045]] 
+**The Moon or Bust - Android:** [[https://play.google.com/store/apps/details?id=com.ionomy.tmob]]<br> 
+**The Moon or Bust - iOS:** [[https://itunes.apple.com/us/app/the-moon-or-bust/id1293644045]] 
 <br><br>
 ![Social media and info](http://ionomy.wiki/images/header_images_ionomy_social_media_and_info2.png)
 <br><br> 
@@ -107,24 +107,20 @@ Keep up to date on the ionomy chat and social media channels
 ![Trading markets and exchanges](http://ionomy.wiki/images/header_images_ionomy_trading_markets_and_exchanges3.png)
 <br><br> 
 [https://bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Bittrex Trading 
-exchange<br><br>
+exchange<br>
 [https://international.bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Bittrex Trading exchange (International) 
-
 [https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION](https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION) UpBit Trading 
 exchange<br>
-<br>
 [https://ionomy.com/en/markets/btc-ion](https://ionomy.com/en/markets/btc-ion)<br> ionomy Trading exchange and markets
 
 ## Coin development and wallet releases
 
-[https://github.com/ionomy/ion/releases](https://github.com/ionomy/ion/releases) ionomy official wallet releases 
-
+[https://github.com/ionomy/ion/releases](https://github.com/ionomy/ion/releases) ionomy official wallet releases<br> 
 [https://github.com/cevap/ion](https://github.com/cevap/ion) ION Core coin development <br><br>
 
 ## ION Block explorers
 
-[https://chainz.cryptoid.info/ion/](https://chainz.cryptoid.info/ion/) ION Chainz Explorer
-
+[https://chainz.cryptoid.info/ion/](https://chainz.cryptoid.info/ion/) ION Chainz Explorer<br>
 [https://ionchain.com](https://ionchain.com) ION Chain Explorer
 
 
