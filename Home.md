@@ -36,7 +36,7 @@ XDM is the first on chain token for the ION blockchain, it is a deflationary sto
 <br>
 **Twitter:** https://twitter.com/inflationsucks
 <br>
-**Facebook:** https://www.facebook.com/Dark-Matter-Money-1855613344506587
+**Facebook:** https://www.facebook.com/storeofvalue/
 <br>
 **GitHub:** https://github.com/DeflationLabs
 <br><br>
