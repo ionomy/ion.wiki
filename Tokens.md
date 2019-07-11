@@ -1,6 +1,6 @@
 # Use Cases, Scenario’s, Walkthroughts - for tokens
 
-[back to main page](https://github.com/ionomy/ion/wiki/Tokens)
+[This is the main ION Tokens page](https://github.com/ionomy/ion/wiki/Tokens)
 
 ## Introduction
 
