@@ -20,8 +20,7 @@ References:
 
 For the technical principles underlying ION Group Tokenization, the above documentation is used as our standard.
 
-ION developers fine tuned, extended and customized the Group Tokenization implementation. This documentation aims to support the ION
-community in:
+ION developers fine tuned, extended and customized the Group Tokenization implementation. This documentation aims to support the ION community in:
 - Using the ION group token system
 - Creating additional tests as part of the development process
 - Finding new use cases that need development support
@@ -29,7 +28,7 @@ community in:
 ## Scenario's
 
 ### Perform basic operations with tokens
-- Case "[Send tokens](UseCases_tokens_Send-tokens.md)"
+- Case "[Send tokens](Tokens/UseCases_tokens_Send-tokens.md)"
 - Case "[Token balance](UseCases_tokens_Token-balance.md)"
 - Case "[View information related to a token group](UseCases_tokens_View-token-information.md)"
 
