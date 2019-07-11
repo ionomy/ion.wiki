@@ -25,6 +25,8 @@
 
 **ION Token System**
 
+[Documentation/Tokens](https://github.com/ionomy/ion/wiki/Tokens)
+<br>
 
 **General FAQ**<br><br>
 [How to backup my wallet and its data](https://github.com/ionomy/ion/wiki/How-to-backup-my-wallet-and-its-data)<br><br>
