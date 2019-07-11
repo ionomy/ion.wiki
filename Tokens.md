@@ -28,7 +28,7 @@ ION developers fine tuned, extended and customized the Group Tokenization implem
 ## Scenario's
 
 ### Perform basic operations with tokens
-- Case "[Send tokens](Tokens/UseCases_tokens_Send-tokens.md)"
+- Case "[Send tokens](UseCases_tokens_Send-tokens.md)"
 - Case "[Token balance](UseCases_tokens_Token-balance.md)"
 - Case "[View information related to a token group](UseCases_tokens_View-token-information.md)"
 
