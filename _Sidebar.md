@@ -23,7 +23,7 @@
 
 [ionomy Zendesk hosted Sharenodes and dedicated Masternodes FAQ](https://support.ionomy.com/hc/en-us/sections/115001435487-ionomy-com-Hosted-Sharenodes-and-dedicated-Masternodes)<br>
 
-**ION Token System**
+**ION on chain Token system creation and utilization**
 
 [ION Tokens Main Article](https://github.com/ionomy/ion/wiki/Tokens)
 <br><br>
