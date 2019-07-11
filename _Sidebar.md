@@ -25,7 +25,7 @@
 
 **ION Token System**
 
-[Tokens](https://github.com/ionomy/ion/wiki/Tokens/)
+[Tokens](https://github.com/ionomy/ion/wiki/Tokens/README.md)
 <br>
 
 **General FAQ**<br><br>
