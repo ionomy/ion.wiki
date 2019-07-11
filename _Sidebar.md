@@ -35,15 +35,18 @@
 <br><br>
 [UseCases tokens View-token-information](https://github.com/ionomy/ion/wiki/UseCases_tokens_View-token-information.md)
 <br><br>
-**Testing tokens on regtest**
+**Testing ION tokens on regtest**
 <br><br>
 [UseCases regtest Start-regtest](https://github.com/ionomy/ion/wiki/UseCases_regtest_Start-regtest.md)
 <br><br>
 [UseCases regtest Access Token Management Key](https://github.com/ionomy/ion/wiki/UseCases_regtest_Access-Token-Management-Key.md)
 <br><br>
-**Token group management**
+**ION Token group management**
+<br><br>
 [UseCases tokens Key-rotation-with-token-authorities](https://github.com/ionomy/ion/wiki/UseCases_tokens_Key-rotation-with-token-authorities.md)
+<br><br>
 **Create and distribute the XDM token according to the IEO**
+<br><br>
 [UseCases tokens Create-Management-Tokens](https://github.com/ionomy/ion/wiki/UseCases_tokens_Create-Management-Tokens.md)
 <br><br>
 [UseCases tokens Drop-token-mint-capability](https://github.com/ionomy/ion/wiki/UseCases_tokens_Drop-token-mint-capability.md)
