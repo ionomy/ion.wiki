@@ -40,10 +40,9 @@ XDM is the first on chain token for the ION blockchain, it is a deflationary sto
 <br>
 **GitHub:** https://github.com/DeflationLabs
 <br><br>
-
-ION on chain tokens
-
-Documentation for the ION on chain tokens including the creation, configuration, minting and securing of those created can be found at https://github.com/ionomy/ion/wiki/Tokens
+![ioncoin on chain tokens](http://ionomy.wiki/images/header_images_ion_on_chain_tokens.png)
+<br><br>
+Developer documentation for the ION on chain tokens including the creation, configuration, minting and securing of those created can be found at https://github.com/ionomy/ion/wiki/Tokens
 
 ![Gaming with ionomy](http://ionomy.wiki/images/header_images_gaming_with_ionomy.png)
 <br><br>
