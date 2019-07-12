@@ -118,9 +118,9 @@ exchange<br>
 [https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION](https://upbit.com/exchange?code=CRIX.UPBIT.BTC-ION) UpBit Trading 
 exchange<br>
 [https://ionomy.com/en/markets/btc-ion](https://ionomy.com/en/markets/btc-ion)<br> ionomy Trading exchange and markets
-
-## Coin development and wallet releases
-
+<br><br>
+![Coin development and wallet releases](http://ionomy.wiki/images/header_images_ionomy_coin_dev_wallet_releases2.png)
+<br><br>
 [https://github.com/ionomy/ion/releases](https://github.com/ionomy/ion/releases) ionomy official wallet releases<br> 
 [https://github.com/cevap/ion](https://github.com/cevap/ion) ION Core coin development <br><br>
 
