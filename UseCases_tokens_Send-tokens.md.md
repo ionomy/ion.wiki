@@ -34,13 +34,15 @@ If you do not know the tokengroup ID of the token you want to send, find the tok
 $ tokeninfo ticker XDM
 [
   {
-    "groupIdentifier": "ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g",
-    "txid": "43fb5d0a4c7cdf2f1993bdfcf2d964ee00a44b8e7fd3ffab6b9aa7abf4693109",
+    "groupIdentifier": "tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj",
+    "txid": "9e071b2647f40f937b9f688a16a7e5919106e12fb344a1cf7ec63c76e1be62c7",
     "ticker": "XDM",
     "name": "DarkMatter",
     "decimalPos": 13,
-    "URL": "https://www.darkmatter.info/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "URL": "https://raw.githubusercontent.com/ioncoincore/ATP-descriptions/master/ION-testnet-XDM.json",
+    "documentHash": "f5125a90bde180ef073ce1109376d977f5cbddb5582643c81424cc6cc842babd",
+    "status": [
+    ]
   }
 ]
 ```
@@ -48,7 +50,7 @@ $ tokeninfo ticker XDM
 Send the token:
 ```
 # Send 0.1234567890123 XDM to address g5LvnLSdmGJW97fSNYBTu5GgZySY6v9rVv
-$ token send ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g g5LvnLSdmGJW97fSNYBTu5GgZySY6v9rVv 0.1234567890123
+$ token send tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj g5LvnLSdmGJW97fSNYBTu5GgZySY6v9rVv 0.1234567890123
 f12de18eda9d9764152f884bb0d32fd14607b2baa86ddda29679b91c3bc7118c
 ```
 
