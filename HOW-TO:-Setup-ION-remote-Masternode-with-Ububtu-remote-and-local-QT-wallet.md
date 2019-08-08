@@ -67,7 +67,7 @@ Staying in the local wallet, send exactly 20,000 ION to the Masternode address y
 Open the debug console (Tools > Debug console)
 Type the following command (For proof of transaction with sending the 20,000 ION):
 
-`masternode outputs`
+`getmasternodeoutputs`
 
 Keep to the returned details safe as you will need this later.
 
@@ -179,7 +179,7 @@ Start the masternode on your remote wallet:
 
     5. Use the following command on your remote wallet to check status:
 
-     `./ion-cli masternode status`
+     `./ion-cli getmasternodestatus`
 
 You should see something like:
 
