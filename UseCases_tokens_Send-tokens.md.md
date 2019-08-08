@@ -50,7 +50,7 @@ $ tokeninfo ticker XDM
 Send the token:
 ```
 # Send 0.1234567890123 XDM to address g5LvnLSdmGJW97fSNYBTu5GgZySY6v9rVv
-$ token send tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj g5LvnLSdmGJW97fSNYBTu5GgZySY6v9rVv 0.1234567890123
+$ sendtoken tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj g5LvnLSdmGJW97fSNYBTu5GgZySY6v9rVv 0.1234567890123
 f12de18eda9d9764152f884bb0d32fd14607b2baa86ddda29679b91c3bc7118c
 ```
 
