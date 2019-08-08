@@ -42,13 +42,17 @@ The syntax for creating a new token is as follows:
 
 In our example we are creating a test token with the following attributes
 
-**Name:*** HulkToken  
-**Ticker:*** HULK  
+**Name:** HulkToken  
+**Ticker:** HULK  
 **Decimal Positions:** 0  
 **URL:** https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json  
 **Docment Hash:** 367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a   
 
-**Token name can be up to 32 characters, the token ticker can be up to 8*
+Token: name: Up to 32 characters  
+Ticker: up to 8 characters  
+Decimal positions: Up to 12  
+URL: Link to the json file containing the token information, including summary and contact (follow the link above to see example of json format)  
+Document Hahs: Hash of json file from the URL link
 
 ### Preview your token
 ```
