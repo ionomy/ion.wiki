@@ -152,4 +152,4 @@ $ gettokenbalance
 Token creation process is complete. 
 
 
-
+**Next:** [Use Cases - Send Tokens](https://github.com/ionomy/ion/wiki/UseCases_tokens_Send-tokens.md) 
