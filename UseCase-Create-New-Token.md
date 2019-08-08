@@ -93,7 +93,7 @@ $ tokeninfo groupid tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sq
 }
 ```
 
-Find Authority Token address
+### Find Authority Token address
 
 ```
 $ scantokens start tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar
