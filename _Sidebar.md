@@ -29,7 +29,7 @@
 <br><br>
 **ION Token system Basic Operations**
 <br><br>
-[UseCases tokens Create-New-Token](https://github.com/ionomy/ion/wiki/UseCase---Create-New-Token.md)
+[UseCases tokens Create-New-Token](https://github.com/ionomy/ion/wiki/UseCase---Create-New-Token)
 <br><br>
 [UseCases tokens Send-tokens](https://github.com/ionomy/ion/wiki/UseCases_tokens_Send-tokens.md)
 <br><br>
