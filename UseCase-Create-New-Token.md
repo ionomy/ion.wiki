@@ -7,7 +7,7 @@ $ getnewaddress
 g7hdTS73rTb8HB1NUB9aicaUm6vvWDGg8t
 ```
 
-**Send that address at least 1 XDM and at least .001 ION to attach the token**
+**Send that address at least 1 XDM and at least .1 ION for fees and token attachment**
 
 ### Verify token balance
 ```
