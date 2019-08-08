@@ -36,8 +36,8 @@ _Look up the token group information of XDM_
 ```
 $ tokeninfo all
 [
-  {
-    "groupIdentifier": "ionrt1zudc0feh",
+   {
+    "groupIdentifier": "tion1zudhs0lx",
     "txid": "0000000000000000000000000000000000000000000000000000000000000000",
     "ticker": "ION",
     "name": "Ion",
@@ -46,79 +46,55 @@ $ tokeninfo all
     "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
   },
   {
-    "groupIdentifier": "ionrt1zw655y77hx0l6m95em7ekcqm78v9v72s04yrsksup43haq0crvtqc9jyfpt",
-    "txid": "fd80ec76be10825eac045fa7999621b44e1e34f7879ffcf55c1b444dd3c77068",
+    "groupIdentifier": "tion1zvrt7ka7nd5xuxfqz0q4uffxv94nj6wprvpycvyynz73ghyvle0ssu6h595",
+    "txid": "83b985aba8119bd533cbe00d42cfaec25d4563023c7fecf5ea7a78aa34ed8949",
     "ticker": "MAGIC",
     "name": "MagicToken",
     "decimalPos": 4,
-    "URL": "https://wiki.lspace.org/mediawiki/Magic/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "URL": "https://raw.githubusercontent.com/ioncoincore/ATP-descriptions/master/ION-testnet-MAGIC.json",
+    "documentHash": "4f92d91db24bb0b8ca24a2ec86c4b012ccdc4b2e9d659c2079f5cc358413a765"
   },
   {
-    "groupIdentifier": "ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw",
-    "txid": "18251f19739a5013681d3becc9c523ebee374f8b0410d3cc8d073078a6d56b68",
+    "groupIdentifier": "tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj",
+    "txid": "9e071b2647f40f937b9f688a16a7e5919106e12fb344a1cf7ec63c76e1be62c7",
     "ticker": "XDM",
     "name": "DarkMatter",
     "decimalPos": 13,
-    "URL": "https://www.darkmatter.info/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "URL": "https://raw.githubusercontent.com/ioncoincore/ATP-descriptions/master/ION-testnet-XDM.json",
+    "documentHash": "f5125a90bde180ef073ce1109376d977f5cbddb5582643c81424cc6cc842babd"
   },
   {
-    "groupIdentifier": "ionrt1z0etg43nh9g7h6p6st89vexuzcz967jy856xtzathunhpz0wn7ascea3s6c",
-    "txid": "b9f55a3485c6ce4261689f0f29ebd46d4dfab56b9e252659cbffe0c4f364e057",
+    "groupIdentifier": "tion1zdrdupsksyucmpr7a9gcn5stn0h5m3j26l8k24t52khm5pp9jutssmkpl7v",
+    "txid": "f3ee899655c9817bf6a183bf8e252b6fad153ca6a7e9cb70d523d445d87300bb",
     "ticker": "ATOM",
-    "name": "Atom",
+    "name": "Atoms",
     "decimalPos": 0,
-    "URL": "https://www.ionomy.com/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "URL": "https://raw.githubusercontent.com/ioncoincore/ATP-descriptions/master/ION-testnet-ATOM.json",
+    "documentHash": "b0425ee4ba234099970c53c28288da749e2a1afc0f49856f4cab82b37f72f6a5"
   },
   {
-    "groupIdentifier": "ionrt1zw2qfu0hfuttvxwszv3980x9tsxsmdh7zmew9e7hecl436da4xfqqfj5ud6",
-    "txid": "89b35b2b26c2208db457969da1f7de0bb6b01620410514d83175b718379ce0bc",
-    "ticker": "CST",
-    "name": "CustomToken",
-    "decimalPos": 8,
-    "URL": "https://www.google.com/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
-  }
+    "groupIdentifier": "tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar",
+    "txid": "680d43bf3e5e7cadd5664651193e9323c65bcba0b6f7a446fede3352e4945101",
+    "ticker": "HULK",
+    "name": "HulkToken",
+    "decimalPos": 0,
+    "URL": "https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json",
+    "documentHash": "367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a"
+  },
 ]
 
-$ tokeninfo ticker XDM
+$ tokeninfo groupid tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj
 [
-  {
-    "groupIdentifier": "ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw",
-    "txid": "18251f19739a5013681d3becc9c523ebee374f8b0410d3cc8d073078a6d56b68",
+ {
+    "groupIdentifier": "tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj",
+    "txid": "9e071b2647f40f937b9f688a16a7e5919106e12fb344a1cf7ec63c76e1be62c7",
     "ticker": "XDM",
     "name": "DarkMatter",
     "decimalPos": 13,
-    "URL": "https://www.darkmatter.info/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
-  }
-]
-
-$ tokeninfo name darkmatter
-[
-  {
-    "groupIdentifier": "ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw",
-    "txid": "18251f19739a5013681d3becc9c523ebee374f8b0410d3cc8d073078a6d56b68",
-    "ticker": "XDM",
-    "name": "DarkMatter",
-    "decimalPos": 13,
-    "URL": "https://www.darkmatter.info/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
-  }
-]
-
-$ tokeninfo groupid ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw
-[
-  {
-    "groupIdentifier": "ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw",
-    "txid": "18251f19739a5013681d3becc9c523ebee374f8b0410d3cc8d073078a6d56b68",
-    "ticker": "XDM",
-    "name": "DarkMatter",
-    "decimalPos": 13,
-    "URL": "https://www.darkmatter.info/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "URL": "https://raw.githubusercontent.com/ioncoincore/ATP-descriptions/master/ION-testnet-XDM.json",
+    "documentHash": "f5125a90bde180ef073ce1109376d977f5cbddb5582643c81424cc6cc842babd",
+    "status": [
+    ]
   }
 ]
 ```
