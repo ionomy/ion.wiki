@@ -22,39 +22,48 @@ No preconditions.
 
 To show all tokens in a wallet, use the following command:
 ```
-$ token balance
+$ gettokenbalance
 [
   {
-    "groupIdentifier": "ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g",
-    "balance": 0.1234567890123
+    "groupIdentifier": "tion1zdrdupsksyucmpr7a9gcn5stn0h5m3j26l8k24t52khm5pp9jutssmkpl7v",
+    "ticker": "ATOM",
+    "name": "Atoms",
+    "balance": "100"
   },
   {
-    "groupIdentifier": "ionrt1z0etg43nh9g7h6p6st89vexuzcz967jy856xtzathunhpz0wn7ascea3s6c",
-    "balance": 6
+    "groupIdentifier": "tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar",
+    "ticker": "HULK",
+    "name": "HulkToken",
+    "balance": "99990",
+    "authorities": "mint melt child rescript subgroup"
   },
   {
-    "groupIdentifier": "ionrt1zw2qfu0hfuttvxwszv3980x9tsxsmdh7zmew9e7hecl436da4xfqqfj5ud6",
-    "authorities": "melt"
+    "groupIdentifier": "tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj",
+    "ticker": "XDM",
+    "name": "DarkMatter",
+    "balance": "99.0000000000000"
   }
 ]
 ```
 
-This wallet holds 0.1234567890123 XDM, 6 ATOM and a melt authority for CST.
+This wallet holds 99 XDM, 100 ATOM, full authority HULK, and balance of 99990 HULK
 
 If you want to retrieve the token group info connected to the tokengroup ID returned by the token balance command, use the
 `tokeninfo groupid` command:
 
 ```
-$ tokeninfo groupid ionrt1zw2qfu0hfuttvxwszv3980x9tsxsmdh7zmew9e7hecl436da4xfqqfj5ud6
+$ tokeninfo groupid tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar
 [
   {
-    "groupIdentifier": "ionrt1zw2qfu0hfuttvxwszv3980x9tsxsmdh7zmew9e7hecl436da4xfqqfj5ud6",
-    "txid": "89b35b2b26c2208db457969da1f7de0bb6b01620410514d83175b718379ce0bc",
-    "ticker": "CST",
-    "name": "CustomToken",
-    "decimalPos": 8,
-    "URL": "https://www.google.com/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "groupIdentifier": "tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar",
+    "txid": "680d43bf3e5e7cadd5664651193e9323c65bcba0b6f7a446fede3352e4945101",
+    "ticker": "HULK",
+    "name": "HulkToken",
+    "decimalPos": 0,
+    "URL": "https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json",
+    "documentHash": "367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a",
+    "status": [
+    ]
   }
 ]
 ```
@@ -62,24 +71,24 @@ $ tokeninfo groupid ionrt1zw2qfu0hfuttvxwszv3980x9tsxsmdh7zmew9e7hecl436da4xfqqf
 To retrieve only the balance of a specific group, specify the tokengroup ID as a parameter as follows:
 
 ```
-$ token balance ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g
+$ gettokenbalance ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g
 [
   {
-    "groupIdentifier": "ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g",
-    "balance": 1.1234567890123
-  }
+  "groupIdentifier": "tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj",
+  "balance": "99.0000000000000"
+}
 ]
 ```
 
 To retrieve only the balance of a specific group at a specific address, specify both parameters:
 
 ```
-$ token balance ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g gDA68DU2u6So92Nw6uknEV5ieEg1WA2CiR
+$ gettokenbalance tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj g7hdTS73rTb8HB1NUB9aicaUm6vvWDGg8t
 [
   {
-    "groupIdentifier": "ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g",
-    "balance": 1.0000000000000
-  }
+  "groupIdentifier": "tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj",
+  "balance": "99.0000000000000"
+}
 ]
 ```
 
