@@ -1,3 +1,7 @@
+## Release Candidate Downloads
+
+# Sample testnet ioncoin.conf
+
 ## Scenario's
 
 ### Perform basic operations with tokens
