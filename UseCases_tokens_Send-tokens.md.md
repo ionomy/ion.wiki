@@ -28,7 +28,7 @@ The command to use is: `sendtoken [TOKENGROUPID] [IONADDRESS] [AMOUNT]`
 
 **Steps**: 
 
-If you do not know the tokengroup ID of the token you want to send, find the tokengroup ID:
+If you do not know the tokengroup ID of the token you want to send, one way to find the tokengroup ID:
 ```
 $ tokeninfo ticker XDM
 [
