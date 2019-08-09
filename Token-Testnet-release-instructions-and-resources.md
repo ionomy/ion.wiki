@@ -26,11 +26,6 @@ addnode=155.138.244.253
 - Case "[View information related to a token group](UseCases_tokens_View-token-information.md)"
 - Case "[Create new token](https://github.com/ionomy/ion/wiki/UseCase-Create-New-Token)"
 
-### Testing tokens on regtest
-
-- Case "[Start Regtest](UseCases_regtest_Start-regtest.md)"
-- Case "[Access Management Tokens](UseCases_regtest_Access-Token-Management-Key.md)
-
 ### Token group management
 - Case "[Key rotation with token authorities](UseCases_tokens_Key-rotation-with-token-authorities.md)"
 
