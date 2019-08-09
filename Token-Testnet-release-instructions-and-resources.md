@@ -2,6 +2,8 @@
 
 ## Sample testnet ioncoin.conf
 
+## Default Testnet Data Directories
+
 ## Scenario's
 
 ### Perform basic operations with tokens
