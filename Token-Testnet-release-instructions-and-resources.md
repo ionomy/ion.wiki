@@ -1,6 +1,8 @@
 ## Release Candidate Downloads
 ***RELEASE CANIDATES ARE FOR TESTNET USE ONLY. DO NOT USE ON MAIN NET***
 ## Sample testnet ioncoin.conf
+In order to connect to the testnet you will need to create or edit your ioncoin.conf. Below is an example of a testnet ioncoin.conf with current nodes to connect to. 
+
 ```
 testnet=1
 addnode=38.122.91.218
