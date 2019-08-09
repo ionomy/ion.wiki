@@ -31,6 +31,7 @@ ION developers fine tuned, extended and customized the Group Tokenization implem
 - Case "[Send tokens](UseCases_tokens_Send-tokens.md)"
 - Case "[Token balance](UseCases_tokens_Token-balance.md)"
 - Case "[View information related to a token group](UseCases_tokens_View-token-information.md)"
+- Case "[Create new token](UseCase-Create-New-Token.md)"
 
 ### Testing tokens on regtest
 
