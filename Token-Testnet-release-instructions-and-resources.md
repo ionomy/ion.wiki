@@ -39,3 +39,7 @@ addnode=155.138.244.253
 - Case "[Find token authorities](UseCases_tokens_Find-token-authorities.md)"
 
 ## Feedback and Test Reports
+Please leave feedback and bug reports in the comments area for the current pull request.   
+You will find the comments field at the bottom of the page.
+
+https://github.com/ioncoincore/ion/pull/168
