@@ -1,7 +1,13 @@
 ## Release Candidate Downloads
 ***RELEASE CANIDATES ARE FOR TESTNET USE ONLY. DO NOT USE ON MAIN NET***
 ## Sample testnet ioncoin.conf
-
+```
+testnet=1
+addnode=38.122.91.218
+addnode=149.29.2.18
+addnode=45.77.198.226
+addnode=155.138.244.253
+```
 ## Default Testnet Data Directories
 
 ## Scenario's
