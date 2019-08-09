@@ -1,5 +1,5 @@
 ## Release Candidate Downloads
-
+***RELEASE CANIDATES ARE FOR TESTNET USE ONLY. DO NOT USE ON MAIN NET***
 ## Sample testnet ioncoin.conf
 
 ## Default Testnet Data Directories
