@@ -9,8 +9,16 @@ addnode=45.77.198.226
 addnode=155.138.244.253
 ```
 ## Default Testnet Data Directories
+**Windows**  
+` C:\Users\YourUserName\Appdata\Roaming\ioncoin\testnet` 
+ 
+**OSX**  
+` ~/Library/Application Support/ioncoin/testnet`  
 
-## Scenario's
+**Linux**  
+`~/.ioncoin/testnet`  
+
+## Scenarios
 
 ### Perform basic operations with tokens
 - Case "[Send tokens](UseCases_tokens_Send-tokens.md)"
