@@ -45,6 +45,9 @@ $ tokeninfo ticker XDM
   }
 ]
 ```
+**Additional options for finding groupid of tokens**  
+`$ gettokenbalance`  
+`$ tokeninfo all`  
 
 Send the token:
 ```
