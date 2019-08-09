@@ -31,7 +31,7 @@ addnode=155.138.244.253
 ### Token group management
 - Case "[Key rotation with token authorities](UseCases_tokens_Key-rotation-with-token-authorities.md)"
 
-### Create and distribute the XDM token according to the IEO
+### Advanced Token Management
 
 - Case "[Create Management Tokens](UseCases_tokens_Create-Management-Tokens.md)"
 - Case "[Drop mint capability](UseCases_tokens_Drop-token-mint-capability.md)"
