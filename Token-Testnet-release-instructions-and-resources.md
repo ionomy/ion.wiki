@@ -38,4 +38,4 @@ addnode=155.138.244.253
 - Case "[Drop mint capability](UseCases_tokens_Drop-token-mint-capability.md)"
 - Case "[Find token authorities](UseCases_tokens_Find-token-authorities.md)"
 
-### Feedback and Test Reports
+## Feedback and Test Reports
