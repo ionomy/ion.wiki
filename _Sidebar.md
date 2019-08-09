@@ -62,8 +62,6 @@
 [HOW TO: Import private key to ION 3.0 Wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Import-private-key-to-ION-3.0-Wallet)<br><br>
 [How to generate an onion privacy address](https://github.com/ionomy/ion/wiki/How-to-generate-an-onion-privacy-address)
 <br><br>
-[How to: backup ION coin blockchain database](https://support.ionomy.com/hc/en-us/articles/360017731391-How-to-backup-ION-coin-blockchain-database)<br><br>
-[HOW TO: Import private key to ION 3.0 Wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Import-private-key-to-ION-3.0-Wallet) <br><br>
 [Multisend](https://github.com/ionomy/ion/wiki/Multisend)<br><br>
 
 **User-Documentation**<br><br>
