@@ -12,8 +12,7 @@
 
 **Summary**:
 
-When sending tokens, a user needs to specify the tokengroup ID, the recipient address and the amount of tokens to send.
-(At the moment, coin control isn't implemented.)
+When sending tokens, a user needs to specify the tokengroup ID, the recipient ION address and the amount of tokens to send. (At the moment, coin control isn't implemented.)
 
 - While the precision of regular ION transactions is 8 decimals after the decimal separator (which is the same as with Bitcoin), a token
 creator can specify how many decimals after the decimal separator he wants for his token group. DarkMatter for example knows a 13
