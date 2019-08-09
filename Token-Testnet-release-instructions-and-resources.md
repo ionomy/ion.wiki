@@ -1,6 +1,6 @@
 ## Release Candidate Downloads
 
-# Sample testnet ioncoin.conf
+## Sample testnet ioncoin.conf
 
 ## Scenario's
 
