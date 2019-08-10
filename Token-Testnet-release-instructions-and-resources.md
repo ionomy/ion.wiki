@@ -1,5 +1,9 @@
 ## Release Candidate Downloads
-***RELEASE CANIDATES ARE FOR TESTNET USE ONLY. DO NOT USE ON MAIN NET***
+***RELEASE CANIDATES ARE FOR TESTNET USE ONLY. DO NOT USE ON MAIN NET.***  
+See instructions below to configure for testnet only.
+
+https://github.com/ioncoincore/ion/releases/tag/v4.0.0rc1
+
 ## Sample testnet ioncoin.conf
 In order to connect to the testnet you will need to create or edit your ioncoin.conf. Below is an example of a testnet ioncoin.conf with current nodes to connect to. 
 
