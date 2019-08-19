@@ -26,7 +26,7 @@ MULTISEND COMMANDS (usage: multisend <command>)
 
 How to check if multisend is active?
 ------------------------------------
-If you had some previous setups, you can check if you have already any existing and get their activity state: `masternode print`. If you have never used it, your output will look like this:
+If you had some previous setups, you can check if you have already any existing and get their activity state: `multisend print`. If you have never used it, your output will look like this:
 
     tor@tor ~ $ ion-cli multisend print
     [
@@ -202,7 +202,7 @@ If we check now, 64+12+22=98 which means that in this calculation, it means that
  1. ### Activate the current MultiSend vector on masternode rewards
     
     If you had some previous setups, you can check if you have already any existing and get their activity state:
-    `masternode print`. If you have never used it, your output will look like this:
+    `multisend print`. If you have never used it, your output will look like this:
     ```
     tor@tor ~ $ ion-cli multisend print
     [

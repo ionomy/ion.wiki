@@ -19,8 +19,8 @@ We will be following the steps below in order.
 
 * Create new address
 * Send 20,000 ION to it 
-* In console  masternode genkey {goes in both masternode.conf & ioncoin.conf} 
-* In console  masternode outputs {goes in masternode.conf} 
+* In console:  createmasternodekey {goes in both masternode.conf & ioncoin.conf} 
+* In console:  getmasternodeoutputs {goes in masternode.conf} 
 * Restart 
 * Click on Start missing in the Masternode tab
 
@@ -47,7 +47,7 @@ Save and restart your wallet again.
 
 Open the debug console from the file menu, File > Tools > Debug Console.
 
-Do `masternode genkey`
+Do `createmasternodekey`
 
 This is your Masternode 'link' key, so be sure to copy the key and keep securely for later use.
 
@@ -77,7 +77,7 @@ Restart your wallet
 
 From the File Menu > Tools > Open **Masternode Configuration File**
 
-The masternode.conf format consists of a space separated text file. Each line consisting of an alias (Your Masternodes name), IP address followed by port, masternode genkey, collateral output transaction id and finally, collateral output index.
+The masternode.conf format consists of a space separated text file. Each line consisting of an alias (Your Masternodes name), IP address followed by port, masternode key (output of `createmasternodekey`), collateral output transaction id and finally, collateral output index.
 
 `<Name of your masternode> <IP address of your remote wallet>:12700 <The privkey from Step 2> <The txhash from Step 5> <The outputidx from Step 5>`
 
@@ -138,7 +138,7 @@ masternode=1<br>
 externalip=(The public IP of your remote wallet)<br>
 bind=(The public IP of your remote wallet)<br>
 masternodeaddr=(The public IP of your remote wallet):12700<br>
-masternodeprivkey=(The masternode genkey from Step 2)<br><br>
+masternodeprivkey=(The masternode key created at Step 2)<br><br>
 *_Make sure to replace rpcuser and rpcpassword with your own secure versions._<br>
 
 **Start the masternode**

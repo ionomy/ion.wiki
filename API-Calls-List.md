@@ -87,7 +87,6 @@ Control  |              |                          |
 | `getpoolinfo` |  | **Depreciated in version 3.0.0** Returns anonymous pool-related information | N
 | `listmasternodeconf` | [filter] | Print masternode.conf in JSON format. | N
 | `listmasternodes` | [filter] | Get a ranked list of masternodes. Optional filter by txhash, status, or payment address. | N
-| `masternode` | <command> | **Depreciated in version 2.3.1** Set of commands to execute masternode related actions. | Y/N
 | `masternodeconnect` | <address> | Attempts to connect to specified masternode address. | N
 | `masternodecurrent` |  | Get current masternode winner. | N
 | `masternodedebug` |  | Print masternode status. | N
