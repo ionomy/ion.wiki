@@ -13,7 +13,7 @@
 **Summary**:
 
 Unlike with the ION native tokens (ION and xION), user tokens cannot be created through staking. However, when one has the correct
-authority (a `mint authority` for that specific token), a user can create new user tokens through direct minting using the `token mint` command.
+authority (a 'mint authority' for that specific token), a user can create new user tokens through direct minting using the `minttoken` command.
 
 When creating a new token group (see e.g. [Create management tokens](UseCases_tokens_Create-Management-Tokens.md)), the token creator receives
 two token coins:
@@ -35,7 +35,7 @@ This use case describes scanning the blockchain for token mint authorities for a
 (here: dropping the token mint authority) and verifying that the chain no longer holds a mint authority for a specific coin.
 
 The command to use is:
-- `token dropauthorities [TOKENGROUPID] [TRANSACTIONID] [OUTPUTNR] [authorityflag1] (authorityflag2) (authorityflag..)`: drop the specified authorities from the authority output of the specified tokengroup located at the specified transaction output.
+- `droptokenauthorities [TOKENGROUPID] [TRANSACTIONID] [OUTPUTNR] [authorityflag1] (authorityflag2) (authorityflag..)`: drop the specified authorities from the authority output of the specified tokengroup located at the specified transaction output.
 
 To drop the mint authority, `mint` should be specified in the list of authority flag parameters.
 
@@ -109,10 +109,10 @@ The above resuls show that there is 1 coin that is a token authority
 _Identify coins in our wallet that hold DarkMatter token authorities_
 
 The command to list coins in our wallet that hold token authorities is: 
-`token listauthorities (TOKENGROUPID) (IONADDRESS)`. List all DarkMatter authorities that we own using the command:
+`listtokenauthorities (TOKENGROUPID) (IONADDRESS)`. List all DarkMatter authorities that we own using the command:
 
 ```
-$ token listauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw
+$ listtokenauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw
 [
   {
     "groupIdentifier": "ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw",
@@ -128,14 +128,14 @@ This shows that the only token authority on the blockchain is in our wallet.
 
 _Explicitly drop authorities from a token authority coin_
 
-Call the `token dropauthorities` command on the tokengroup ID for DarkMatter, and explicitly provide the transactionhash and transaction
+Call the `droptokenauthorities` command on the tokengroup ID for DarkMatter, and explicitly provide the transactionhash and transaction
 output number of the token authority that you want to alter. Also provide which token authority flags to drop; when specifying all existing
 flags or when specifying `all`, the complete authority will be removed.
 
 In the case of DarkMatter, we want to remove the `mint` authority.
 
 ```
-$ token dropauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw 285994e794a299013a55b3797d7296c5de68f46dbcd605218a16d2983dba0a17 1 mint
+$ droptokenauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw 285994e794a299013a55b3797d7296c5de68f46dbcd605218a16d2983dba0a17 1 mint
 
 {
   "groupIdentifier": "ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw",

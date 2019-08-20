@@ -4,16 +4,17 @@
 
 ## Case "Access the TokenManagementKey"
 
-**Scenario**: The ionomy team wants to use Token Management functions
+**Scenario**: Bootstrap the ATP system
 
 **Feature**: The TokenManagementKey unlocks Token Management functions
 
-**Actor**: A token group manager
+**Actor**: A tokengroup dev
 
 **Summary**:
 
 The Token Managment public key is defined in src/chainparams.cpp. Like the spork key, this key is different for Mainnet, Testnet and Regtest.
-(Ultimately, this hard coded key is replaced by a limited token (MagicToken), which is easier to secure by using multi signature addresses and key rotation.)
+Step by step, the functions managed by this hard coded key will become managed by a limited token (MagicToken), which is easier to
+secure by using multi signature addresses and key rotation.
 Token Management Transactions demonstrate that they are performed by somebody with access to the Token Management Key by spending ION from the Token Management Address.
 - The actor needs to import the Token Management Private Key.
 - The actor needs to ensure the Token Management Address has funds (ION).
@@ -33,8 +34,6 @@ Regtest's Token Management Public Key is `gAQQQjA4DCT2EZDVK6Jae4mFfB217V43Nt` (a
 importprivkey cUnScAFQYLW8J8V9bWr57yj2AopudqTd266s6QuWGMMfMix3Hff4
 
 # Move funds into the Token Management Address
-sendtoaddress gAQQQjA4DCT2EZDVK6Jae4mFfB217V43Nt 1
-sendtoaddress gAQQQjA4DCT2EZDVK6Jae4mFfB217V43Nt 1
 sendtoaddress gAQQQjA4DCT2EZDVK6Jae4mFfB217V43Nt 1
 
 # Mine 6 Regtest blocks to ensure the funds in the Token Management Address are available for spending

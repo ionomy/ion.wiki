@@ -111,7 +111,7 @@ $ scantokens start tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8d
   "ION_amount": 0.00000001,  
   "token_authorities": "mint melt child rescript subgroup",  
   "height": 6079  
-    }
+}
 ```
 The authority address is auto-created in the token creation process. 
 
@@ -150,7 +150,7 @@ $ gettokenbalance
   "ticker": "HULK"
   "name": "HulkToken",
   "balance": "100000",
-  "authorities": "mint melt child rescript subgroup"
+  "authorities": "mint melt child rescript subgroup configure"
 }
 ```
 

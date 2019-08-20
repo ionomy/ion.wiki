@@ -19,7 +19,8 @@ of data that uniquely defines the token creation parameters. These parameters ar
 - The token group flags (currenlty only the flag 'management tokens' is used)
 
 The commands to see the parameters that define the token, use the command `tokeninfo`:
-- `tokeninfo all`: displays a full list of tokengroups.
+- `tokeninfo all`: displays a full overview of tokengroups.
+- `tokeninfo list`: displays a full list of ticker/tokengroup ID pairs.
 - `tokeninfo stats`: display statistics about tokengroups.
 - `tokeninfo ticker [TICKER]`: display all information on the token identified by this ticker.
 - `tokeninfo name [TOKENNAME]`: display all information on the token identified by this token name.

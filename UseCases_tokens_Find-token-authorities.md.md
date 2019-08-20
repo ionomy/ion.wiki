@@ -27,8 +27,8 @@ There are two options:
 
 A token creator can find the currently available token authorities using the following commands:
 - `scantokens start [TOKENGROUPID]`: scan the full public blockchain for all currently available token coins, including both spendable tokens and token authorities
-- `token listauthorities (TOKENGROUPID)`: show the wallet's unspend transaction outputs that are token authorities. The scan can be limited by tokengroup.
-- `token balance (TOKENGROUPID) (IONADDRESS)`: show the wallet's per-token balance, including the total of the token authorities available in the wallet. The scan can be limited by tokengroup or by tokengroup and ION address.
+- `listtokenauthorities (TOKENGROUPID)`: show the wallet's unspend transaction outputs that are token authorities. The scan can be limited by tokengroup.
+- `gettokenbalance (TOKENGROUPID) (IONADDRESS)`: show the wallet's per-token balance, including the total of the token authorities available in the wallet. The scan can be limited by tokengroup or by tokengroup and ION address.
 
 _Look up the token group ID of DarkMatter_
 Scantokens needs the ID of a tokengroup as a parameter, and the other two commands may have the ID of a tokengroup as a parameter.
@@ -70,7 +70,7 @@ $ scantokens start ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9t
       "address": "g9cD8fBPBvECUL2s7FSiKkbwS9SjGGH1Pn",
       "scriptPubKey": "206b90584ea1de00256de98e0e82900b719d360515f3ea6bd90b6838f69119600c0800000000000000fcb6757576a9144ad6371453d3daeb613a202266219fe66949f23788ac",
       "ION_amount": 0.00000001,
-      "token_authorities": "melt child rescript subgroup",
+      "token_authorities": "melt child rescript subgroup configure",
       "height": 355
     },
     {
@@ -84,7 +84,7 @@ $ scantokens start ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9t
     }
   ],
   "total_amount": 71000.0000000000000,
-  "token_authorities": "melt child rescript subgroup"
+  "token_authorities": "melt child rescript subgroup configure"
 }
 ```
 
@@ -96,17 +96,17 @@ The current scan shows a very limited number of token transactions for the DarkM
 _Identify coins in our wallet that hold DarkMatter token authorities_
 
 The command to list coins in our wallet that hold token authorities is: 
-`token listauthorities (TOKENGROUPID) (IONADDRESS)`. To list all DarkMatter authorities that you own, use the following command:
+`listtokenauthorities (TOKENGROUPID) (IONADDRESS)`. To list all DarkMatter authorities that you own, use the following command:
 
 ```
-$ token listauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw
+$ listtokenauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw
 [
   {
     "groupIdentifier": "ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw",
     "txid": "285994e794a299013a55b3797d7296c5de68f46dbcd605218a16d2983dba0a17",
     "vout": 1,
     "address": "g9cD8fBPBvECUL2s7FSiKkbwS9SjGGH1Pn",
-    "token_authorities": "melt child rescript subgroup"
+    "token_authorities": "melt child rescript subgroup configure"
   }
 ]
 ```
@@ -116,22 +116,22 @@ _List the token authorities that are available in the wallet_
 The command to show the total available tokens and token authorities in the wallet is `token balance (TOKENGROUPID) (IONADDRESS)`.
 
 ```
-$ token balance
+$ gettokenbalance
 [
   {
     "groupIdentifier": "ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g",
     "balance": 71000.0000000000000,
-    "authorities": "melt child rescript subgroup"
+    "authorities": "melt child rescript subgroup configure"
   },
   {
     "groupIdentifier": "ionrt1zw655y77hx0l6m95em7ekcqm78v9v72s04yrsksup43haq0crvtqc9jyfpt",
     "balance": 5000.0000,
-    "authorities": "mint melt child rescript subgroup"
+    "authorities": "mint melt child rescript subgroup configure"
   },
   {
     "groupIdentifier": "ionrt1z0etg43nh9g7h6p6st89vexuzcz967jy856xtzathunhpz0wn7ascea3s6c",
     "balance": 100000,
-    "authorities": "melt child rescript subgroup"
+    "authorities": "melt child rescript subgroup configure"
   }
 ]
 ```
