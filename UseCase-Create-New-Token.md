@@ -49,11 +49,11 @@ In our example we are creating a test token with the following attributes
 **Docment Hash:** 367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a   
 
 
-**Token:** name: Up to 32 characters  
-**Ticker:** up to 8 characters  
-**Decimal positions:** Up to 12  
-**URL:** Link to the json file containing the token information, including summary and contact (follow the link above to see example of json format)  
-**Document Hash:** Hash of json file from the URL link
+**Name:** Max 30 characters.
+**Ticker:** Max 10 characters.
+**Decimal positions:** Max 16. (More positions after the decimal separator means less positions before the decimal separator, with a maximum of 18 for both together.)
+**URL:** Link to the json file containing the token information, including summary and contact (follow the link above to see example of json format). Maxiumum URL length is 98.
+**Document Hash:** Hash of json file from the URL link.
 
 ### Preview your token
 ```
@@ -109,7 +109,7 @@ $ scantokens start tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8d
   "address": "gLYtsYw1JhvAQPJTejLc7PvAGBbVaWM28F",  
   "scriptPubKey": "2091db324699a8b1c0502fee10aa5494ca69ad5a9300da252c6c6214d6a6667d000800000000000000fcb6757576a914c2df1b997c0446ece03f97b250453788ccb391f188ac",  
   "ION_amount": 0.00000001,  
-  "token_authorities": "mint melt child rescript subgroup",  
+  "token_authorities": "mint melt child rescript subgroup configure",  
   "height": 6079  
 }
 ```
@@ -120,8 +120,9 @@ In this case the Authority Address of HULK is: `gLYtsYw1JhvAQPJTejLc7PvAGBbVaWM2
 It is best to back up the private key of this address in order to ensure you don't lose access to the authority token
 
 ## Mint Tokens
-Minting tokens will cost a further .5 XDM (at time of writing)  
-The syntax for minting tokens is as follows
+Minting tokens will cost a further 0.5 XDM (at time of writing). The maximum amount coin tokens you can mint is determined by the
+decimal position set during token configuration: the total number of decimal positions before and after the decimal separator is max 18.
+The syntax for minting tokens is as follows:
 
 `$ minttoken [GROUPID] [Address] [Amount]`
 

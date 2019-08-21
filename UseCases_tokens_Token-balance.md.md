@@ -35,7 +35,7 @@ $ gettokenbalance
     "ticker": "HULK",
     "name": "HulkToken",
     "balance": "99990",
-    "authorities": "mint melt child rescript subgroup"
+    "authorities": "mint melt child rescript subgroup configure"
   },
   {
     "groupIdentifier": "tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj",

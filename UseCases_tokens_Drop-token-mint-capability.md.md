@@ -79,7 +79,7 @@ $ scantokens start ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9t
       "address": "g9cD8fBPBvECUL2s7FSiKkbwS9SjGGH1Pn",
       "scriptPubKey": "206b90584ea1de00256de98e0e82900b719d360515f3ea6bd90b6838f69119600c0800000000000000fcb6757576a9144ad6371453d3daeb613a202266219fe66949f23788ac",
       "ION_amount": 0.00000001,
-      "token_authorities": "mint melt child rescript subgroup",
+      "token_authorities": "mint melt child rescript subgroup configure",
       "height": 355
     },
     {
@@ -93,7 +93,7 @@ $ scantokens start ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9t
     }
   ],
   "total_amount": 71000.0000000000000,
-  "token_authorities": "mint melt child rescript subgroup"
+  "token_authorities": "mint melt child rescript subgroup configure"
 }
 ```
 
@@ -119,7 +119,7 @@ $ listtokenauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9s
     "txid": "285994e794a299013a55b3797d7296c5de68f46dbcd605218a16d2983dba0a17",
     "vout": 1,
     "address": "g9cD8fBPBvECUL2s7FSiKkbwS9SjGGH1Pn",
-    "token_authorities": "mint melt child rescript subgroup"
+    "token_authorities": "mint melt child rescript subgroup configure"
   }
 ]
 ```
@@ -132,10 +132,10 @@ Call the `droptokenauthorities` command on the tokengroup ID for DarkMatter, and
 output number of the token authority that you want to alter. Also provide which token authority flags to drop; when specifying all existing
 flags or when specifying `all`, the complete authority will be removed.
 
-In the case of DarkMatter, we want to remove the `mint` authority.
+In the case of DarkMatter, we want to remove the `mint` authority and the `configure` authority.
 
 ```
-$ droptokenauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw 285994e794a299013a55b3797d7296c5de68f46dbcd605218a16d2983dba0a17 1 mint
+$ droptokenauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw 285994e794a299013a55b3797d7296c5de68f46dbcd605218a16d2983dba0a17 1 mint configure
 
 {
   "groupIdentifier": "ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw",
@@ -144,7 +144,7 @@ $ droptokenauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9s
   "coin": "COutput(285994e794a299013a55b3797d7296c5de68f46dbcd605218a16d2983dba0a17, 1, 1) [0.00000001]",
   "script": "6b90584ea1de00256de98e0e82900b719d360515f3ea6bd90b6838f69119600c 00000000000000fc OP_GROUP OP_DROP OP_DROP OP_DUP OP_HASH160 c4e69bf63f95a9e7845a63f6c29d9875dfc52675 OP_EQUALVERIFY OP_CHECKSIG",
   "destination": "gLjdD9DcjwGRhkRNnUuM6euSobFMNPdpLf",
-  "token_authorities": "mint melt child rescript subgroup",
+  "token_authorities": "mint melt child rescript subgroup configure",
   "authorities_to_keep": "melt child rescript subgroup"
 }
 ```
@@ -180,9 +180,7 @@ $ scantokens start ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9t
   "token_authorities": "melt child rescript subgroup"
 }
 ```
-In this case, there is 1 token authority for DarkMatter, and it does not include the mint authority.
-Note that the resulting mint authority is stored in a new address (in this case, `gPQrewF6LJdno63tmTXwjmqDVrzMsPhdxj`).
-
+In this case, there is 1 token authority for DarkMatter, and it does not include the mint authority nor the configure authority.
 
 **Postconditions**:
 

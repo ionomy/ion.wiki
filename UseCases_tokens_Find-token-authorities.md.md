@@ -96,7 +96,7 @@ The current scan shows a very limited number of token transactions for the DarkM
 _Identify coins in our wallet that hold DarkMatter token authorities_
 
 The command to list coins in our wallet that hold token authorities is: 
-`listtokenauthorities (TOKENGROUPID) (IONADDRESS)`. To list all DarkMatter authorities that you own, use the following command:
+`listtokenauthorities (TOKENGROUPID)`. To list all DarkMatter authorities that you own, use the following command:
 
 ```
 $ listtokenauthorities ionrt1zd4eqkzw580qqftdax8qaq5spdce6ds9zhe7567epd5r3a53r9sqc9tz0tw
