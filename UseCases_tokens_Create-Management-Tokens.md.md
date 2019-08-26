@@ -56,7 +56,7 @@ You'll need to use the `groupIdentifier` returned by the `managementtoken new` c
 Enter the following commands on regtest:
 
 ```
-$ configuremanagementtoken MAGIC MagicToken 4 https://wiki.lspace.org/mediawiki/Magic 0 true
+$ configuremanagementtoken MAGIC MagicToken 4 https://github.com/ioncoincore/ATP-descriptions/blob/master/ION-testnet-MAGIC.json 4f92d91db24bb0b8ca24a2ec86c4b012ccdc4b2e9d659c2079f5cc358413a765 true
 {
   "groupIdentifier": "ionrt1zw655y77hx0l6m95em7ekcqm78v9v72s04yrsksup43haq0crvtqc9jyfpt",
   "transaction": "fd80ec76be10825eac045fa7999621b44e1e34f7879ffcf55c1b444dd3c77068"
@@ -84,13 +84,13 @@ $ generate 1
 Next, create and mint DarkMatter and Atoms
 
 ```
-$ configuremanagementtoken XDM DarkMatter 13 https://www.darkmatter.info/ 0 true
+$ configuremanagementtoken XDM DarkMatter 13 https://github.com/ioncoincore/ATP-descriptions/blob/master/ION-testnet-XDM.json f5125a90bde180ef073ce1109376d977f5cbddb5582643c81424cc6cc842babd true
 {
   "groupIdentifier": "ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g",
   "transaction": "43fb5d0a4c7cdf2f1993bdfcf2d964ee00a44b8e7fd3ffab6b9aa7abf4693109"
 }
 
-$ configuremanagementtoken ATOM Atom 0 https://www.ionomy.com/ 0 true
+$ configuremanagementtoken ATOM Atom 0 https://github.com/ioncoincore/ATP-descriptions/blob/master/ION-testnet-ATOM.json b0425ee4ba234099970c53c28288da749e2a1afc0f49856f4cab82b37f72f6a5 true
 {
   "groupIdentifier": "ionrt1z0etg43nh9g7h6p6st89vexuzcz967jy856xtzathunhpz0wn7ascea3s6c",
   "transaction": "b9f55a3485c6ce4261689f0f29ebd46d4dfab56b9e252659cbffe0c4f364e057"
@@ -122,8 +122,8 @@ $ tokeninfo all
     "ticker": "MAGIC",
     "name": "MagicToken",
     "decimalPos": 4,
-    "URL": "https://wiki.lspace.org/mediawiki/Magic/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "URL": "https://github.com/ioncoincore/ATP-descriptions/blob/master/ION-testnet-MAGIC.json",
+    "documentHash": "4f92d91db24bb0b8ca24a2ec86c4b012ccdc4b2e9d659c2079f5cc358413a765"
   },
   {
     "groupIdentifier": "ionrt1z08suycj85usle25z7c8fy0pvqg82759dkant22edca55z5c8q0qc3czz0g",
@@ -131,8 +131,8 @@ $ tokeninfo all
     "ticker": "XDM",
     "name": "DarkMatter",
     "decimalPos": 13,
-    "URL": "https://www.darkmatter.info/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "URL": "https://github.com/ioncoincore/ATP-descriptions/blob/master/ION-testnet-XDM.json",
+    "documentHash": "f5125a90bde180ef073ce1109376d977f5cbddb5582643c81424cc6cc842babd"
   },
   {
     "groupIdentifier": "ionrt1z0etg43nh9g7h6p6st89vexuzcz967jy856xtzathunhpz0wn7ascea3s6c",
@@ -140,8 +140,8 @@ $ tokeninfo all
     "ticker": "ATOM",
     "name": "Atom",
     "decimalPos": 0,
-    "URL": "https://www.ionomy.com/",
-    "documentHash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "URL": "https://github.com/ioncoincore/ATP-descriptions/blob/master/ION-testnet-ATOM.json",
+    "documentHash": "b0425ee4ba234099970c53c28288da749e2a1afc0f49856f4cab82b37f72f6a5"
   }
 ]
 ```
