@@ -1,0 +1,2 @@
+## How to Upgrade
+If you are running an older version, start by backing up your dat, and then shut it down. Wait until it has completely shut down (which might take a few minutes for older versions), then run the installer (on Windows) or just copy over /Applications/ion-Qt (on Mac) or iond/ion-qt (on Linux).
