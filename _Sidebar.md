@@ -12,7 +12,7 @@
 
 **Upgrade**
 
-[HOW TO: Upgrade your to ION 3.0 (windows)](https://github.com/ionomy/ion/wiki/HOW-TO:-Upgrade-your-to-ION-3.0-(windows))
+[HOW TO: Upgrade your to ION 4.0 ](https://github.com/ionomy/ion/wiki/How-to-Upgrade-to-4.0)
 
 **ION Masternodes**
 
