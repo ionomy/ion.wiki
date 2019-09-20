@@ -104,11 +104,11 @@ Go to your home directory
 
 **Unzip and extract** 
 
-tar -zxvf ion-3.1.01-x86_64-linux-gnu.tar.xz
+tar -zxvf ion-4.0.0.tar.gz
 
 **Go to your ION bin directory**
 
-cd ion-3.1.0.1/bin
+cd ion-4.0.0/bin
 
 *Note: If this is the first time running the wallet in the VPS, you’ll need to start the wallet: 
 
