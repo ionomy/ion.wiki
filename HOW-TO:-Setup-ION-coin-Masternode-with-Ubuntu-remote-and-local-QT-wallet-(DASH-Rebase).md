@@ -312,9 +312,9 @@ You’ll need an “`OwnerKeyAddr`” for voting (later) and for masternode regi
 
 A new address will be generated within the wallet and will be displayed on screen in the console window.
 
-         Example output:
+Example output:
 	
-         i0nFXhqrdDG1GZWKJAN6dQba6dZdgBGAip
+i0nFXhqrdDG1GZWKJAN6dQba6dZdgBGAip
 
 Paste the address generated on your screen into your text editor and label it as “`OwnerKeyAddr`”.
 
@@ -326,9 +326,9 @@ Next, you’ll  be generating a `payoutAddress` that receives the masternode rew
 
 `getnewaddress PayoutAddress`
 
-         **Example output:**
+**Example output:**
 
-         i84AChqrdED2FHEFBCV7dWgt0fEaaGAEao
+i84AChqrdED2FHEFBCV7dWgt0fEaaGAEao
 
 It is also possible to generate and fund another address as the “transaction fee source” (labelled as `FeeSourceAddress`):
 
@@ -356,18 +356,18 @@ The command has the following syntax:
 
 Open a text editor to prepare this command, replacing each syntax argument as follows:
 
-`collateralHash`: The txid of the 20,000 ION collateral funding transaction
-`collateralIndex`: The output index of the 20,000 ION funding transaction
-`ipAndPort`: Masternode IP address and port, in the format x.x.x.x:yyyy, where the IP address is the IP address of your remote masternode server (VPS), and the standard ION Mainnet port is 12700. The standard ION Testnet port is 27170.
-`ownerKeyAddr`: The new ION address generated above for the owner/voting address. 
-If you own the private key connected to the `ownerKeyAddr` (which is a public key), you can change the masternode's configuration, e.g. through the protx update_registrar command.
-`operatorPubKey`: The BLS public key generated above (or provided by your hosting service).
-The `operatorPrivKey` is added to the configuration file of the remote masternode node, and is used to demonstrate to the network that the remote masternode node acts on behalf of you, the owner of the `operatorPubKey`.
-`votingKeyAddr`: The new ION address generated above for owner/voting, or the address of a delegate, used for proposal voting and other functions.
-The person owning the private key belonging to the `votingKeyAddr` can vote on behalf of the masternode that is registered with this `votingKeyAddr`.
-`operatorReward`: The percentage of the block reward allocated to the operator as payment. [Most users will choose 0, indicating that 100% of the reward will go to the `payoutAddress`.]
-`payoutAddress`: A new or existing normal ION address to receive the owner’s masternode rewards. Payouts are sent to the `payoutAddress`. (If there is an operator reward, these payouts are deducted from the amount sent here, and sent to the operator instead.)
-`feeSourceAddress`: An (optional) address used to fund ProTx fee. When a feeSource Address is specified, the `payoutAddress` will not be used for fees.
+`collateralHash`: The txid of the 20,000 ION collateral funding transaction<br>
+`collateralIndex`: The output index of the 20,000 ION funding transaction<br>
+`ipAndPort`: Masternode IP address and port, in the format x.x.x.x:yyyy, where the IP address is the IP address of your remote masternode server (VPS), and the standard ION Mainnet port is 12700. The standard ION Testnet port is 27170.<br>
+`ownerKeyAddr`: The new ION address generated above for the owner/voting address. <br>
+If you own the private key connected to the `ownerKeyAddr` (which is a public key), you can change the masternode's configuration, e.g. through the protx update_registrar command.<br>
+`operatorPubKey`: The BLS public key generated above (or provided by your hosting service).<br>
+The `operatorPrivKey` is added to the configuration file of the remote masternode node, and is used to demonstrate to the network that the remote masternode node acts on behalf of you, the owner of the `operatorPubKey`.<br>
+`votingKeyAddr`: The new ION address generated above for owner/voting, or the address of a delegate, used for proposal voting and other functions.<br>
+The person owning the private key belonging to the `votingKeyAddr` can vote on behalf of the masternode that is registered with this `votingKeyAddr`.<br>
+`operatorReward`: The percentage of the block reward allocated to the operator as payment. [Most users will choose 0, indicating that 100% of the reward will go to the `payoutAddress`.]<br>
+`payoutAddress`: A new or existing normal ION address to receive the owner’s masternode rewards. Payouts are sent to the `payoutAddress`. (If there is an operator reward, these payouts are deducted from the amount sent here, and sent to the operator instead.)<br>
+`feeSourceAddress`: An (optional) address used to fund ProTx fee. When a feeSource Address is specified, the `payoutAddress` will not be used for fees.<br>
 When sending this registration transaction to the ION network (which you will do a bit later), you must pay a fee. If `feeSourceAddress` is specified, the fee will be paid from this address.
 
 **Notes about the above keys and addresses:**
