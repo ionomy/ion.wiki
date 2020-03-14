@@ -83,9 +83,9 @@ For security, it is best practice not to run the system as the root user and so 
 
 `adduser --gecos "" <username>`
 
-          **Example adding user “MN1”:** 
+**Example adding user “MN1”:** 
 
-           `adduser --gecos "" mn1`
+`adduser --gecos "" mn1`
 
 Press return, then add the new user to the sudo users file:
 
@@ -99,8 +99,8 @@ Switch user from the root user to the newly created user:
 
 `su <username>`
 
-          For example:
-          `su mn1`
+For example:
+`su mn1`
 
 # Update the server:
 
@@ -183,7 +183,7 @@ After the wallet has synced, click on **Tools**, then click **Debug Console** an
 
 Paste this newly created address into a text editor then label it “mn1” or “masternode collateral.” Adding a recognizable label (like mn1) will make it easy to recognize it when you need it later.
 
-**Security note: **Backup your private key securely!
+**Security note:** Backup your private key securely!
 
 It is best practice to back up the private keys for this address before filling it with the required masternode collateral. To backup the private key enter the following:
 
