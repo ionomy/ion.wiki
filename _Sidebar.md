@@ -16,8 +16,9 @@
 
 **ION Masternodes**
 
-[ION Masternode FAQ](https://github.com/ionomy/ion/wiki/Masternode-FAQ)
-[HOW TO: Setup ION remote Masternode with Ububtu remote and local QT wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-remote-Masternode-with-Ububtu-remote-and-local-QT-wallet)<br>
+[ION Masternode FAQ](https://github.com/ionomy/ion/wiki/Masternode-FAQ)<br>
+(new) [HOW TO: Setup ION remote Masternode with Ububtu remote and local QT wallet (DASH-Rebase)](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-coin-Masternode-with-Ubuntu-remote-and-local-QT-wallet-(DASH-Rebase))<br>
+(old) [HOW TO: Setup ION remote Masternode with Ububtu remote and local QT wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-remote-Masternode-with-Ububtu-remote-and-local-QT-wallet)<br>
 
 **ionomy Sharenodes**
 
