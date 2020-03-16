@@ -1,4 +1,4 @@
-This guide contains instructions to set up a single ION mainnet masternode manually using a combination of a local desktop wallet (ION Qt) and a remote wallet (ION daemon) on a virtual private server (VPS).
+This guide contains instructions to set up a single ION mainnet masternode manually using a combination of a local desktop wallet (ION QT) and a remote wallet (ION daemon) on a virtual private server (VPS).
 
 **For moderate to advanced users**
 
@@ -12,7 +12,7 @@ If you don’t want to dive into the complexity of do-it-yourself masternode set
 
 **To operate a masternode, you will need:**
 * 20,000.01 ION coin (20,000 for collateral/.01 for transaction fees).
-* A local wallet available from https://github.com/ionomy/ion/releases for the ION collateral.
+* A local QT wallet available from https://github.com/ionomy/ion/releases for the ION collateral.
 * A local LINUX computer instance or remote Virtual Private Server (VPS) to run the ION masternode daemon wallet and access the collateral coins remotely.
 
 
@@ -71,7 +71,7 @@ When you see the prompt “Login as,” enter:
 
 Follow prompts to enter the password assigned by your provider and press “Return.”
 
-If your provider does not require a password change upon initial login, it is best security practice to set a root password yourself. A strong password should be randomly generated and should contain both upper and lowercase characters as well as numbers and special characters.
+If your provider does not require a password change upon initial login, it is the best security practice to set a root password yourself. A strong password should be randomly generated and should contain both upper and lowercase characters as well as numbers and special characters.
 
 To change root password, enter:
 
@@ -166,7 +166,7 @@ Next, you’ll configure the **local** “controller” wallet (on desktop). You
 
 # Setting up the local desktop wallet
 
-First, configure your preferences on the ION Qt for easy masternode management.
+First, configure your preferences on the ION QT for easy masternode management.
 
 **Windows:** Under Settings > Options choose Preferences
 **Mac:** Ion Core > Preferences
@@ -489,3 +489,5 @@ ownerKeyAddr: This is the output from `getnewaddress ownerKeyAddr`
 votingKeyAddr: This is the same as the `ownerKeyAddress` as above)
 
 feeSourceAddress: This is the output from `feeSourceAddress`. This address must have ION in it for the fee.
+
+
