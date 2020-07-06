@@ -22,7 +22,7 @@ C:\Users\YourUserName\Appdata\Roaming\ioncoin
 **Linux Default Data Directory**<br>
 ~/.ioncoin
 
-**Mac Default Data Directory**<br>
+**MacOS (OS X) Default Data Directory**<br>
 ~/Library/Application Support/ioncoin/
 > To open this hidden folder on Mac, launch Finder and from the top menu select Go->Go to Folder. Copy+paste the above location and press Go.
 
