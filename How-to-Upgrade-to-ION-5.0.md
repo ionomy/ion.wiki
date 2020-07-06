@@ -10,11 +10,11 @@ Remember, this data file contains the private keys to all of your ION coins that
 
 ## Prepare the wallet data folder for ION 5.0
 
-1. Clear the `.ioncoin` directory (folder) of everything EXCEPT:
-``wallet.dat<br>
-ioncoin.conf``
+1. Clear the `.ioncoin` directory (folder) of everything EXCEPT:<br>
+`wallet.dat`<br>
+`ioncoin.conf`
 
-_See below for the default data directory (folder) location for your OS:_
+_See below for the default data directory location for your OS:_
 
 **Windows Default Directory**<br>
 C:\Users\YourUserName\Appdata\Roaming\ioncoin
