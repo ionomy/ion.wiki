@@ -14,7 +14,7 @@ Remember, this data file contains the private keys to all of your ION coins that
 ``wallet.dat
 ioncoin.conf``
 
-See below for the default data directory location on your OS:
+2. See below for the default data directory (folder) location for your OS:
 
 Windows Default Directory
 C:\Users\YourUserName\Appdata\Roaming\ioncoin
@@ -24,8 +24,8 @@ Linux Default Directory
 
 Mac Default Directory
 ~/Library/Application Support/ioncoin/
-To open this hidden folder on Mac, launch Finder and from the top menu select Go->Go to Folder. Copy+paste the above location and press Go.
+> To open this hidden folder on Mac, launch Finder and from the top menu select Go->Go to Folder. Copy+paste the above location and press Go.
 
-Download and install the [ION 5.0 release](https://github.com/ioncoincore/ion/releases) from the [official ION Coin Core GitHub repository](https://github.com/ionomy/ion).
+3. Download and install the [ION 5.0 release](https://github.com/ioncoincore/ion/releases) from the [official ION Coin Core GitHub repository](https://github.com/ionomy/ion).
 
-Launch ION 5.0 to begin a full resync (this may take some time).
+4. Launch ION 5.0 to begin a full resync (this may take some time).
