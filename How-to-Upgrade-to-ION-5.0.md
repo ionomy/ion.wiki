@@ -10,19 +10,19 @@ Remember, this data file contains the private keys to all of your ION coins that
 
 ## Prepare the wallet data folder for ION 5.0
 
-1. Clear the `.ioncoin` folder of everything EXCEPT:
-``wallet.dat
+1. Clear the `.ioncoin` directory (folder) of everything EXCEPT:
+``wallet.dat<br>
 ioncoin.conf``
 
-2. See below for the default data directory (folder) location for your OS:
+_See below for the default data directory (folder) location for your OS:_
 
-**Windows Default Directory:**
+**Windows Default Directory**<br>
 C:\Users\YourUserName\Appdata\Roaming\ioncoin
 
-**Linux Default Directory:**
+**Linux Default Directory**<br>
 ~/.ioncoin
 
-**Mac Default Directory:**
+**Mac Default Directory**<br>
 ~/Library/Application Support/ioncoin/
 > To open this hidden folder on Mac, launch Finder and from the top menu select Go->Go to Folder. Copy+paste the above location and press Go.
 
