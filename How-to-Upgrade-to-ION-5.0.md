@@ -16,13 +16,13 @@ ioncoin.conf``
 
 2. See below for the default data directory (folder) location for your OS:
 
-Windows Default Directory
+**Windows Default Directory:**
 C:\Users\YourUserName\Appdata\Roaming\ioncoin
 
-Linux Default Directory
+**Linux Default Directory:**
 ~/.ioncoin
 
-Mac Default Directory
+**Mac Default Directory:**
 ~/Library/Application Support/ioncoin/
 > To open this hidden folder on Mac, launch Finder and from the top menu select Go->Go to Folder. Copy+paste the above location and press Go.
 
