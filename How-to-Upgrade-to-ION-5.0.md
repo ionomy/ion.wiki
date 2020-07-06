@@ -16,13 +16,13 @@ Remember, this data file contains the private keys to all of your ION coins that
 
 _See below for the default data directory location for your OS:_
 
-**Windows Default Directory**<br>
+**Windows Default Data Directory**<br>
 C:\Users\YourUserName\Appdata\Roaming\ioncoin
 
-**Linux Default Directory**<br>
+**Linux Default Data Directory**<br>
 ~/.ioncoin
 
-**Mac Default Directory**<br>
+**Mac Default Data Directory**<br>
 ~/Library/Application Support/ioncoin/
 > To open this hidden folder on Mac, launch Finder and from the top menu select Go->Go to Folder. Copy+paste the above location and press Go.
 
