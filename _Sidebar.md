@@ -12,15 +12,15 @@
 
 **Upgrade**
 
-[HOW TO: Upgrade your to ION 4.0 ](https://github.com/ionomy/ion/wiki/How-to-Upgrade-to-4.0)
+[HOW TO: Upgrade to ION 5.0 ](https://github.com/ionomy/ion/wiki/How-to-Upgrade-to-ION-5.0)
 
 **ION Masternodes**
 
 [ION Masternode FAQ](https://github.com/ionomy/ion/wiki/Masternode-FAQ)<br>
 
-(new) [HOW TO: Setup ION remote Masternode with Ububtu remote and local QT wallet (DASH-Rebase)](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-coin-Masternode-with-Ubuntu-remote-and-local-QT-wallet-(DASH-Rebase))<br>
+[HOW TO: Setup ION 5.0 remote Masternode with Ububtu remote and local QT wallet (DASH-Rebase)](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-coin-Masternode-with-Ubuntu-remote-and-local-QT-wallet-(DASH-Rebase))<br>
 
-(old) [HOW TO: Setup ION remote Masternode with Ububtu remote and local QT wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-remote-Masternode-with-Ububtu-remote-and-local-QT-wallet)<br>
+[HOW TO: Setup ION 4.0 remote Masternode with Ububtu remote and local QT wallet](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-remote-Masternode-with-Ububtu-remote-and-local-QT-wallet)<br>
 
 **ionomy Sharenodes**
 
