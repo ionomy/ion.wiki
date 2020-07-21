@@ -84,4 +84,4 @@ Dash uses a protocol called "Sentinel" that enforces a requirement that each mas
 
 That means that anyone with 20,000 ION can set up a masternode on their local Qt wallet, configure a masternode following the quick start guide, and earn rewards.
 
-Once sentinel is enforced, a masternode will only earn rewards if it is regsistered to a unique IP and active server. Follow the [ION 5.0 Remote Masternode Setup Guide](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-coin-Masternode-with-Ubuntu-remote-and-local-QT-wallet-(DASH-Rebase)) to run a fully registered masternode server with Sentinel.
+Once sentinel is enforced, a masternode will only earn rewards if it is regsistered to a unique IP and active server. Follow the [ION 5.0 Remote Masternode Setup Guide](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-coin-Masternode-with-Ubuntu-remote-and-local-QT-wallet-(DASH-Rebase\)) to run a fully registered masternode server with Sentinel.
