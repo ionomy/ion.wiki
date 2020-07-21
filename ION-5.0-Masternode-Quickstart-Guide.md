@@ -77,3 +77,11 @@ Example using our generated information from above
 _Example output_ `76a4f03514eba4ead5e882ffb015478842b19a985c6a0c06c730a717fb23fd49`
 
 If you receive a txid, then your masternode has been submitted. Check your masternodes tab after the transaction has been confirmed to verify activation.
+
+###About Sentinel
+
+Dash uses a protocol called "Sentinel" that enforces a requirement that each masternode be registered to a unique IP address. ION 5 does not yet enforce sentinel.
+
+That means that anyone with 20,000 ION can set up a masternode on their local Qt wallet, configure a masternode following the quick start guide, and earn rewards.
+
+Once sentinel is enforced, a masternode will only earn rewards if it is regsistered to a unique IP and active server. Follow the [ION 5.0 Remote Masternode Setup Guide](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-coin-Masternode-with-Ubuntu-remote-and-local-QT-wallet-(DASH-Rebase)) to run a fully registered masternode server with Sentinel.
