@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="450" height="376" src="https://ionomy.wiki/images/ion_wiki_logo-Github2.png">
+  <img width="350" height="329" src="https://ionomy.wiki/images/ion_wiki_logo-Github2.png">
 </p>
 
 ### Welcome to the ION GitHub wiki! - for all your ION coin digital currency, masternodes and gaming developers needs.
