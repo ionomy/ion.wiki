@@ -12,7 +12,7 @@ If you don’t want to dive into the complexity of do-it-yourself masternode set
 
 **To operate a masternode, you will need:**
 * 20,000.01 ION coin (20,000 for collateral/.01 for transaction fees).
-* A local QT wallet available from https://github.com/ionomy/ion/releases for the ION collateral.
+* A local QT wallet available from https://github.com/ioncoincore/ion/releases for the ION collateral.
 * A local LINUX computer instance or remote Virtual Private Server (VPS) to run the ION masternode daemon wallet and access the collateral coins remotely.
 
 
