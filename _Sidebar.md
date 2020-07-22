@@ -20,7 +20,7 @@
 
 [HOW TO: ION 5.0 Masternode Quickstart Guide](https://github.com/ionomy/ion/wiki/ION-5.0-Masternode-Quickstart-Guide)
 
-[HOW TO: Setup ION 5.0 remote Masternode with Ububtu remote and local QT wallet (DASH-Rebase)](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-coin-Masternode-with-Ubuntu-remote-and-local-QT-wallet-(DASH-Rebase))<br>
+[HOW TO: Setup ION 5.0 remote Masternode with Ubuntu remote and local QT wallet (DASH-Rebase)]https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-5.0-coin-Masternode-with-Ubuntu-remote-and-local-QT-wallet-(DASH-Rebase)<br>
 
 
 
