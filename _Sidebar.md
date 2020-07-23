@@ -23,12 +23,16 @@
 
 [HOW TO: Setup ION 5.0 remote Masternode with Ubuntu remote and local QT wallet(DASH-Rebase)](https://github.com/ionomy/ion/wiki/HOW-TO:-Setup-ION-5.0-coin-Masternode-with-Ubuntu-remote-and-local-QT-wallet-(DASH-Rebase))
 
+**ION coincore QT wallet ELECTRON MINING**
+
+[Mining ION coin ELECTRON tokens with Proof of Work](https://github.com/ionomy/ion/wiki/Mining-ELECTRON-tokens-with-Proof-of-Work)
+<br>
 
 **ionomy Sharenodes**
 
 [ionomy Zendesk hosted Sharenodes and dedicated Masternodes FAQ](https://support.ionomy.com/hc/en-us/sections/115001435487-ionomy-com-Hosted-Sharenodes-and-dedicated-Masternodes)<br>
 
-**ION on chain Token system creation and utilization**
+**ION on-chain Token system creation and utilization**
 
 [ION Tokens Main Article](https://github.com/ionomy/ion/wiki/Tokens)
 <br><br>
