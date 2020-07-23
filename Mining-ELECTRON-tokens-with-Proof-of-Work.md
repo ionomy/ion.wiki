@@ -14,11 +14,11 @@ Now you have read some info and background about PoW and PoS systems and mining 
 
 Mining with the computers CPU on the IONCORE QT wallet:
 
-Download the latest release from https://github.com/ionomy/ion/releases, install and let synced fully which is indicated by a green checkmark, you can also see the progress as the wallet is synchronising.
+Download the latest release from https://github.com/ionomy/ion/releases, install and let sync fully which is indicated by a green checkmark, you can also see the progress as the wallet is synchronising.
 
 Once fully synced, open the ‘Debug Window’ from the File menu and type:
 
-setgenerate true -1
+`setgenerate true -1`
 
 After pressing return the wallet will start PoW mining and nothing more is needed than to wait and receive a reward but due to solo mining, this is not guaranteed. 
 Any sort of mining is a lottery, if you don’t take part there is no chance of a reward, if you do take part, you are taking part of a race with other miners and their hardware. No guarantee of a reward can be made, it is all about chance and one single hash, whatever the size of your mining machine or an entire mining farm.
@@ -27,32 +27,32 @@ Any sort of mining is a lottery, if you don’t take part there is no chance of 
 
 It is possible and in fact, will be required to mine with a suitable computers graphics card as more miners with their mining hardware join the ION network, difficulty also rises making it harder to solve the blocks as the blockchain progresses.
 
-Download the latest release from https://github.com/ionomy/ion/releases, install and let synced fully which is indicated by a green checkmark, you can also see the progress as the wallet is synchronising.
+Download the latest release from [https://github.com/ionomy/ion/releases](https://github.com/ionomy/ion/releases), install and let synced fully which is indicated by a green checkmark, you can also see the progress as the wallet is synchronising.
 
 Once fully synced, open the ioncoin.conf (wallet configuration file) file menu and populate the following, one command per line.
 
-rpcbind=192.168.1.14:3008
-rpcallowip=192.168.1.14
-rpcport=3009
-rpcauthr=ch4ng3.th15
-rpcpassword=m4ke.di553r3nt
-server=1
-daemon=1
+`rpcbind=192.168.1.14:3008`<br>
+`rpcallowip=192.168.1.14`<br>
+`rpcport=3009`<br>
+`rpcauthr=ch4ng3.th15`<br>
+`rpcpassword=m4ke.di553r3nt`<br>
+`server=1`<br>
+`daemon=1`<br>
 
 
-Change the rpcauth and rpcpassword credentials to your own.
+Change the **rpcauth **and **rpcpassword** credentials to your own.
 
-Find out your network ip with ipconfig from the command line, network settings on the computer or with a network scanner change the details on rpcbind and well as the port number (after:)
+Find out your network ip with ipconfig from the command line, network settings on the computer or with a network scanner change the details on **rpcbind **and well as the port number (after:)
 
-Change the rpcbind IP address to that of your machine as above.
+Change the **rpcbind** IP address to that of your machine as above.
 
-Change rpcallowip to the value displayed in ipconfig.
+Change **rpcallowip** to the value displayed in ipconfig.
 
 Now save the ioncoin.conf and restart the computer.
 
 Open the mining software and change to your own details using the following as an example, some switches and syntax entry could co different but just changing the details will work for your rig setup:
 
-./cpuminer -a x11 -o http://192.168.1.14:3008 -u rpc.auth -p 1234567890 -no-longpoll -no-getwork -no-stratum --coinbase-addr=iWdjBjXjtTHiKSNnQF2ooXjoKpVNAFg3Wn 
+`./cpuminer -a x11 -o http://192.168.1.14:3008 -u rpc.auth -p 1234567890 -no-longpoll -no-getwork -no-stratum --coinbase-addr=iWdjBjXjtTHiKSNnQF2ooXjoKpVNAFg3Wn `
 
 ![cmd](https://ionomy.wiki/images/commandlinew.png)
 
@@ -62,11 +62,11 @@ You can run the above example after changing it from a command console or mining
 
 **Switches**
 
--a is the algorithm ION utilises.
--o is the IP address of the QT wallet host computer
--u change this to your rpcauth details, the same as entered in ioncoin.conf
--p change this so it matches that entered in ioncoin.conf
---coinbase-addr is optional and required in some cases.
+-a is the algorithm ION utilises<br>
+-o is the IP address of the QT wallet host computer<br>
+-u change this to your rpcauth details, the same as entered in ioncoin.conf<br>
+-p change this so it matches that entered in ioncoin.conf<br>
+--coinbase-addr is optional and required in some cases<br>
 
 
 **Stratum (connection)**
@@ -83,6 +83,7 @@ Any sort of hardware mining can be expensive with the equipment used as well as 
 
 No responsibility will be accepted for loss of any potential funds including hardware failure - anything you do with mining or the situations it may create is entirely your responsibility.
  
+Have fun ELEC mining!
 
 
 
