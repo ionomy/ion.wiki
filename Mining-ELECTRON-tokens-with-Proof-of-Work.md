@@ -66,9 +66,9 @@ Once fully synced, open the ioncoin.conf (wallet configuration file) file menu a
 `daemon=1`<br>
 
 
-Change the **rpcauth **and **rpcpassword** credentials to your own.
+Change the **rpcauth** and **rpcpassword** credentials to your own.
 
-Find out your network ip with ipconfig from the command line, network settings on the computer or with a network scanner change the details on **rpcbind **and well as the port number (after:)
+Find out your network IP address with ipconfig from the command line, network settings on the computer or with a network scanner changing the details on **rpcbind** and well as the port number (after:)
 
 Change the **rpcbind** IP address to that of your machine as above.
 
@@ -108,8 +108,8 @@ If you are connecting to a mining pool, copy the values that you are provided in
 Any sort of hardware mining can be expensive with the equipment used as well as risky with hardware failure/price volatility. The system running the commands will have extended periods of constant full use and utilisation that does shorten the life of components, make sure adequate cooling of the devices ‘mining’ and local electrical safety practices are fully adhered to!!!
 
 No responsibility will be accepted for loss of any potential funds including hardware failure - anything you do with mining or the situations it may create is entirely your responsibility.
- 
-Have fun ELEC mining!
+
+**Have fun ELEC mining!**
 
 
 
