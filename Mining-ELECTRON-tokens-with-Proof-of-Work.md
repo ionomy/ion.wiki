@@ -23,6 +23,32 @@ Once fully synced, open the ‘Debug Window’ from the File menu and type:
 After pressing return the wallet will start PoW mining and nothing more is needed than to wait and receive a reward but due to solo mining, this is not guaranteed. 
 Any sort of mining is a lottery, if you don’t take part there is no chance of a reward, if you do take part, you are taking part of a race with other miners and their hardware. No guarantee of a reward can be made, it is all about chance and one single hash, whatever the size of your mining machine or an entire mining farm.
 
+**More info**
+
+setgenerate generate ( genproclimit )
+
+Set 'generate' true or false to turn generation on or off.
+Generation is limited to 'genproclimit' processors, -1 is unlimited.
+See the getgenerate call for the current setting.
+
+Arguments:
+1. generate         (boolean, required) Set to true to turn on generation, off to turn off.
+2. genproclimit     (numeric, optional) Set the processor limit for when generation is on. Can be -1 for unlimited.
+
+**Examples:**
+
+Set the generation on with a limit of one processor
+> ion-cli setgenerate true 1
+
+**Check the setting**
+> ion-cli getgenerate 
+
+**Turn off generation**
+> ion-cli setgenerate false
+
+**Using json rpc**
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "setgenerate", "params": [true, 1] }' -H 'content-type: text/plain;' http://127.0.0.1:52705/
+
 **Mining with a CPU/GPU**
 
 It is possible and in fact, will be required to mine with a suitable computers graphics card as more miners with their mining hardware join the ION network, difficulty also rises making it harder to solve the blocks as the blockchain progresses.
