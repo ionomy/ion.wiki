@@ -12,7 +12,7 @@ ION coin blocks are ever moving along and climbing in number one by one, they ar
 
 Now you have read some info and background about PoW and PoS systems and mining you may be wanting to get mining ELEC tokens on the ION blockchain :)
 
-Mining with the computers CPU on the IONCORE QT wallet:
+**Mining with the computers CPU on the IONCORE QT wallet:**
 
 Download the latest release from https://github.com/ionomy/ion/releases, install and let sync fully which is indicated by a green checkmark, you can also see the progress as the wallet is synchronising.
 
