@@ -1,6 +1,6 @@
 **Mining ELECTRON tokens with Proof of Work**
 
-PoS and PoW are network algorithms and processes of coin minting that all node operators of whatever sort must agree and adhere to for continued participation on the network. ION switch to the X11 algorithm at block 1760000 when the fork happened and version 5.0.0 of ION core was the protocol to follow.
+PoS and PoW are network algorithms and associated processes of coin minting including blockchain communications that ALL node operators of whatever sort must agree and adhere to for continued participation on the network. ION switched to the X11 algorithm at block 1760000 when the fork happened and version 5.0.0 of ION core was the protocol to follow.
 
 With the rebase to DASH as well as added improvements from other codebases, the ION network that was before a pure PoS system (after the initial PoW stage early in the blockchain), the system is now PoW/PoS hybrid which adds many improvements to the ION blockchain and network including added speed, enhanced security and anonymity.*
 
@@ -8,20 +8,21 @@ With the rebase to DASH as well as added improvements from other codebases, the 
 
 ***PoW = (Proof of Work = hardware mining):** An action block and process of generating rewards by solving blockhashes which are complex mathematical problems, if a miner with their mining hardware solves the particular blockheight with is a totally unique hash to any other on the network, they win the block reward. 
 
-ION coin blocks are ever moving along and climbing in number one by one, they are set at an incremental time to progress on to the next block with the previous block being full of network transactions - once the blockhash is solved, the transactions within can start the confirmation process and then the next blocks transactions will be pooled and ready for the next miner to submit their hashes and win the block reward.
+_ION coin blocks are ever moving along and climbing in number one by one, they are set at an incremental time to progress on to the next block with the previous block being full of network transactions - once the blockhash is solved, the transactions within can start the confirmation process and then the next blocks transactions will be pooled and ready for the next miner to submit their hashes and win the block reward._
 
 Now you have read some info and background about PoW and PoS systems and mining you may be wanting to get mining ELEC tokens on the ION blockchain :)
 
 **Mining with the computers CPU on the IONCORE QT wallet:**
 
-Download the latest release from https://github.com/ionomy/ion/releases, install and let sync fully which is indicated by a green checkmark, you can also see the progress as the wallet is synchronising.
+Download the latest release from [https://github.com/ionomy/ion/releases](https://github.com/ionomy/ion/releases), install and let sync fully which is indicated by a green checkmark, you can also see the progress as the wallet is synchronising.
 
 Once fully synced, open the ‘Debug Window’ from the File menu and type:
 
 `setgenerate true -1`
 
 After pressing return the wallet will start PoW mining and nothing more is needed than to wait and receive a reward but due to solo mining, this is not guaranteed. 
-Any sort of mining is a lottery, if you don’t take part there is no chance of a reward, if you do take part, you are taking part of a race with other miners and their hardware. No guarantee of a reward can be made, it is all about chance and one single hash, whatever the size of your mining machine or an entire mining farm.
+
+_Any sort of mining is a lottery, if you don’t take part there is no chance of a reward, if you do take part, you are taking part of a race with other miners and their hardware. No guarantee of a reward can be made, it is all about chance and one single hash, whatever the size of your mining machine or an entire mining farm._
 
 **More info**
 
@@ -31,7 +32,7 @@ Set 'generate' true or false to turn generation on or off.
 Generation is limited to 'genproclimit' processors, -1 is unlimited.
 See the getgenerate call for the current setting.
 
-Arguments:
+**Arguments:**
 1. generate         (boolean, required) Set to true to turn on generation, off to turn off.
 2. genproclimit     (numeric, optional) Set the processor limit for when generation is on. Can be -1 for unlimited.
 
