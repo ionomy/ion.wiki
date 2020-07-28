@@ -8,7 +8,7 @@ Remember, this data file contains the private keys to all of your ION coins that
 
 3. Close/Shutdown the ION 4.0 wallet.
 
-## Prepare the wallet data folder for ION 5.0
+## Prepare the wallet data directory for ION 5.0
 
 1. Clear the `.ioncoin` directory (folder) of everything EXCEPT:<br>
 `wallet.dat`<br>
