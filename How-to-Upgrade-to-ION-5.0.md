@@ -26,6 +26,6 @@ C:\Users\YourUserName\Appdata\Roaming\ioncoin
 ~/Library/Application Support/ioncoin/
 > To open this hidden folder on Mac, launch Finder and from the top menu select Go->Go to Folder. Copy+paste the above location and press Go.
 
-3. Download and install the [ION 5.0 release](https://github.com/ioncoincore/ion/releases) from the [official ION Coin Core GitHub repository](https://github.com/ionomy/ion).
+3. Download and install the [ION 5.0 release](https://github.com/ioncoincore/ion/releases) from the [official ION Coin Core GitHub repository](https://github.com/ioncoincore/ion).
 
 4. Launch ION 5.0 to begin a full resync (this may take some time).
