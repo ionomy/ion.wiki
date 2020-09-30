@@ -109,4 +109,5 @@
 [ION coin Technical Whitepaper](https://github.com/ionomy/ion/wiki/ION-Technical-Whitepaper)<br><br>
 [ion coin Bounty Procedures](https://github.com/ionomy/ion/wiki/ion-Bounty-Information)<br><br>
 [ionomy Bounty Information](https://github.com/ionomy/ion/wiki/ionomy-Bounty-Information)<br><br>
+[ionomy ION current events](https://github.com/ionomy/ion/wiki/ionomy-ION-current-events-timeline)<br><br>
 
