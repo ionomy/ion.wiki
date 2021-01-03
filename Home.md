@@ -42,11 +42,11 @@ XDM is the first on chain token for the ION blockchain, it is a deflationary sto
 <br><br>
 ![ION Chain Token System](http://ionomy.wiki/images/header_images_ion_on_chain_tokens.png)
 <br><br>
-Technical documentation for developers and advanced users of ION's on-chain token system, Atomic Token Protocol (ATP), including creation, configuration, minting, melting, and securing of those created can be found at https://github.com/ionomy/ion/wiki/Atomic-Token-Protocol-the-ION-Chain-Token-System.
+Technical documentation for developers and advanced users of ION's on-chain token system, Atomic Token Protocol (ATP), including creation, configuration, minting, melting, and securing of ION tokens can be found at https://github.com/ionomy/ion/wiki/Atomic-Token-Protocol-the-ION-Chain-Token-System.
 
 ![Gaming with ionomy](http://ionomy.wiki/images/header_images_gaming_with_ionomy.png)
 <br><br>
-The ionomy makes it easy for third party and indie game devs to integrate right into the ionomy economy with the Game Grid suite of developer dashboard and API Tools.  https://gamegrid.network <br> <br>
+The ionomy makes it easy for third party and indie game devs to integrate right into the ionomy economy with the Game Grid suite of developer dashboard and API Tools. https://gamegrid.network <br> <br>
 
 ![ionomy gaming tournaments](http://ionomy.wiki/images/header_images_ionomy_gaming_tournaments6.png)
 <br><br> 
