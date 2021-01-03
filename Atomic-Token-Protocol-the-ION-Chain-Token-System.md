@@ -1,4 +1,4 @@
-# History, Original Technical Proposal, Developer Reference, Use Cases, Scenarios, and Walk-throughs
+# History, Original Technical Proposal, Developer Resources, Technical Reference, Use Cases, Scenarios, and Walk-throughs
 
 ## Introduction
 
