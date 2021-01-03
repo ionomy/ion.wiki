@@ -1,6 +1,4 @@
-# Use Cases, Scenario’s, Walkthroughts - for tokens
-
-[This is the main ION Tokens page](https://github.com/ionomy/ion/wiki/Tokens)
+# History, Original Technical Proposal, Developer Reference, Use Cases, Scenarios, and Walk-throughs
 
 ## Introduction
 
