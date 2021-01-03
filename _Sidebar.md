@@ -32,9 +32,9 @@
 
 [ionomy Zendesk hosted Sharenodes and dedicated Masternodes FAQ](https://support.ionomy.com/hc/en-us/sections/115001435487-ionomy-com-Hosted-Sharenodes-and-dedicated-Masternodes)<br>
 
-**ION on-chain Token system creation and utilization**
+**ION chain Token System — Atomic Token Protocol (ATP)**
 
-[Atomic Token Protocol (ATP) Overview](https://github.com/ionomy/ion/wiki/Atomic-Token-Protocol,-the-ION-Token-System)
+[Atomic Token Protocol (ATP) Developer Overview](https://github.com/ionomy/ion/wiki/Atomic-Token-Protocol,-the-ION-Token-System)
 <br><br>
 **ION Token system Basic Operations**
 <br><br>
