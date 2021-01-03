@@ -34,7 +34,7 @@
 
 **ION Chain Token System**
 
-[Atomic Token Protocol (ATP) Developer Overview](https://github.com/ionomy/ion/wiki/Atomic-Token-Protocol,-the-ION-Token-System)
+[Atomic Token Protocol (ATP) Overview](https://github.com/ionomy/ion/wiki/Atomic-Token-Protocol-the-ION-Chain-Token-System)
 <br><br>
 **ION Token system Basic Operations**
 <br><br>
