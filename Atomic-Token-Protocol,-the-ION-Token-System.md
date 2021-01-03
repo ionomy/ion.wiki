@@ -4,15 +4,16 @@
 
 ## Introduction
 
-As part of the integration of game development functionality and blockchain technology, the ION community chose to adopt a token system as part of
-its blockchain core. The [community approved](https://twitter.com/ion_community/status/1017804434724843521) proposal [IIP 0002](https://github.com/ionomy/iips/blob/master/IIP_0002.md) was [put to vote](https://cevap.github.io/doc/IIP_vote_2.html) in July 2018, after which development started. Instead of developing a solution from scratch, the team assessed a number of proposals and implementations that
-were currently being worked on for other Bitcoin family coins. Selection criteria were:
+Atomic Token Protocol, or ATP for short, is ION's unique on-chain token system for tokenizing virtually anything.
+
+As part of the vision for the integration of gaming and blockchain technology, and other foreseen and unforeseen use cases, the ION community sought to adopt a token system as part of its blockchain core. The [community approved](https://twitter.com/ion_community/status/1017804434724843521) proposal [IIP 0002](https://github.com/ionomy/iips/blob/master/IIP_0002.md) was [put to vote](https://cevap.github.io/doc/IIP_vote_2.html) in July 2018, after which development started. Instead of developing a solution from scratch, the team assessed a number of proposals and implementations that were currently being worked on for other Bitcoin family coins. Selection criteria were:
 - Fully open, with active development
 - Emphasis on permissionless transactions
 - Efficient in terms of resource consumption
 - Simple and elegant underlying principles
+— Flexible and powerful
 
-The token system implemented is based on the Group Tokenization proposal by Andrew Stone / BU.
+The subsequent token system that was implemented is based on the Group Tokenization proposal by Andrew Stone / BU.
 
 References:
 - [GROUP Tokenization specification by Andrew Stone](https://docs.google.com/document/d/1X-yrqBJNj6oGPku49krZqTMGNNEWnUJBRFjX7fJXvTs/edit#heading=h.sn65kz74jmuf)
